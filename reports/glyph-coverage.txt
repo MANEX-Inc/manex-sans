@@ -1,0 +1,113 @@
+MANEX Sans Glyph Coverage
+========================================================================
+Required characters: 98
+Original source mappings: 94
+Regular mappings: 193
+Medium mappings: 193
+Semibold mappings: 193
+Bold mappings: 193
+
+Codepoint  Character  Regular  Medium  Semibold  Bold  Status
+------------------------------------------------------------------------
+U+0023        #      numbersign  numbersign  numbersign  numbersign  OK
+U+0024        $      dollar    dollar    dollar    dollar    OK
+U+0025        %      percent   percent   percent   percent   OK
+U+0026        &      ampersand  ampersand  ampersand  ampersand  OK
+U+0028        (      parenleft  parenleft  parenleft  parenleft  OK
+U+0029        )      parenright  parenright  parenright  parenright  OK
+U+002A        *      asterisk  asterisk  asterisk  asterisk  OK
+U+002B        +      plus      plus      plus      plus      OK
+U+002F        /      slash     slash     slash     slash     OK
+U+003C        <      less      less      less      less      OK
+U+003E        >      greater   greater   greater   greater   OK
+U+0040        @      at        at        at        at        OK
+U+005B        [      bracketleft  bracketleft  bracketleft  bracketleft  OK
+U+005C        \      backslash  backslash  backslash  backslash  OK
+U+005D        ]      bracketright  bracketright  bracketright  bracketright  OK
+U+005E        ^      asciicircum  asciicircum  asciicircum  asciicircum  OK
+U+007B        {      braceleft  braceleft  braceleft  braceleft  OK
+U+007C        |      bar       bar       bar       bar       OK
+U+007D        }      braceright  braceright  braceright  braceright  OK
+U+007E        ~      asciitilde  asciitilde  asciitilde  asciitilde  OK
+U+00A2        ¢      cent      cent      cent      cent      OK
+U+00A3        £      sterling  sterling  sterling  sterling  OK
+U+00A4        ¤      currency  currency  currency  currency  OK
+U+00A5        ¥      yen       yen       yen       yen       OK
+U+00A7        §      section   section   section   section   OK
+U+00A9        ©      copyright  copyright  copyright  copyright  OK
+U+00AC        ¬      notsign   notsign   notsign   notsign   OK
+U+00AE        ®      registered  registered  registered  registered  OK
+U+00B0        °      degree    degree    degree    degree    OK
+U+00B1        ±      plusminus  plusminus  plusminus  plusminus  OK
+U+00B2        ²      twosuperior  twosuperior  twosuperior  twosuperior  OK
+U+00B3        ³      threesuperior  threesuperior  threesuperior  threesuperior  OK
+U+00B5        µ      mu        mu        mu        mu        OK
+U+00B6        ¶      paragraph  paragraph  paragraph  paragraph  OK
+U+00B9        ¹      onesuperior  onesuperior  onesuperior  onesuperior  OK
+U+00BC        ¼      onequarter  onequarter  onequarter  onequarter  OK
+U+00BD        ½      onehalf   onehalf   onehalf   onehalf   OK
+U+00BE        ¾      threequarters  threequarters  threequarters  threequarters  OK
+U+00C0        À      Agrave    Agrave    Agrave    Agrave    OK
+U+00C1        Á      Aacute    Aacute    Aacute    Aacute    OK
+U+00C2        Â      Acircumflex  Acircumflex  Acircumflex  Acircumflex  OK
+U+00C3        Ã      Atilde    Atilde    Atilde    Atilde    OK
+U+00C4        Ä      Adieresis  Adieresis  Adieresis  Adieresis  OK
+U+00C5        Å      Aring     Aring     Aring     Aring     OK
+U+00C6        Æ      AE        AE        AE        AE        OK
+U+00C7        Ç      Ccedilla  Ccedilla  Ccedilla  Ccedilla  OK
+U+00C8        È      Egrave    Egrave    Egrave    Egrave    OK
+U+00C9        É      Eacute    Eacute    Eacute    Eacute    OK
+U+00CA        Ê      Ecircumflex  Ecircumflex  Ecircumflex  Ecircumflex  OK
+U+00CB        Ë      Edieresis  Edieresis  Edieresis  Edieresis  OK
+U+00CC        Ì      Igrave    Igrave    Igrave    Igrave    OK
+U+00CD        Í      Iacute    Iacute    Iacute    Iacute    OK
+U+00CE        Î      Icircumflex  Icircumflex  Icircumflex  Icircumflex  OK
+U+00CF        Ï      Idieresis  Idieresis  Idieresis  Idieresis  OK
+U+00D1        Ñ      Ntilde    Ntilde    Ntilde    Ntilde    OK
+U+00D2        Ò      Ograve    Ograve    Ograve    Ograve    OK
+U+00D3        Ó      Oacute    Oacute    Oacute    Oacute    OK
+U+00D4        Ô      Ocircumflex  Ocircumflex  Ocircumflex  Ocircumflex  OK
+U+00D5        Õ      Otilde    Otilde    Otilde    Otilde    OK
+U+00D6        Ö      Odieresis  Odieresis  Odieresis  Odieresis  OK
+U+00D7        ×      multiply  multiply  multiply  multiply  OK
+U+00D8        Ø      Oslash    Oslash    Oslash    Oslash    OK
+U+00D9        Ù      Ugrave    Ugrave    Ugrave    Ugrave    OK
+U+00DA        Ú      Uacute    Uacute    Uacute    Uacute    OK
+U+00DB        Û      Ucircumflex  Ucircumflex  Ucircumflex  Ucircumflex  OK
+U+00DC        Ü      Udieresis  Udieresis  Udieresis  Udieresis  OK
+U+00DD        Ý      Yacute    Yacute    Yacute    Yacute    OK
+U+00E0        à      agrave    agrave    agrave    agrave    OK
+U+00E1        á      aacute    aacute    aacute    aacute    OK
+U+00E2        â      acircumflex  acircumflex  acircumflex  acircumflex  OK
+U+00E3        ã      atilde    atilde    atilde    atilde    OK
+U+00E4        ä      adieresis  adieresis  adieresis  adieresis  OK
+U+00E5        å      aring     aring     aring     aring     OK
+U+00E6        æ      ae        ae        ae        ae        OK
+U+00E7        ç      ccedilla  ccedilla  ccedilla  ccedilla  OK
+U+00E8        è      egrave    egrave    egrave    egrave    OK
+U+00E9        é      eacute    eacute    eacute    eacute    OK
+U+00EA        ê      ecircumflex  ecircumflex  ecircumflex  ecircumflex  OK
+U+00EB        ë      edieresis  edieresis  edieresis  edieresis  OK
+U+00EC        ì      igrave    igrave    igrave    igrave    OK
+U+00ED        í      iacute    iacute    iacute    iacute    OK
+U+00EE        î      icircumflex  icircumflex  icircumflex  icircumflex  OK
+U+00EF        ï      idieresis  idieresis  idieresis  idieresis  OK
+U+00F1        ñ      ntilde    ntilde    ntilde    ntilde    OK
+U+00F2        ò      ograve    ograve    ograve    ograve    OK
+U+00F3        ó      oacute    oacute    oacute    oacute    OK
+U+00F4        ô      ocircumflex  ocircumflex  ocircumflex  ocircumflex  OK
+U+00F5        õ      otilde    otilde    otilde    otilde    OK
+U+00F6        ö      odieresis  odieresis  odieresis  odieresis  OK
+U+00F8        ø      oslash    oslash    oslash    oslash    OK
+U+00F9        ù      ugrave    ugrave    ugrave    ugrave    OK
+U+00FA        ú      uacute    uacute    uacute    uacute    OK
+U+00FB        û      ucircumflex  ucircumflex  ucircumflex  ucircumflex  OK
+U+00FC        ü      udieresis  udieresis  udieresis  udieresis  OK
+U+00FD        ý      yacute    yacute    yacute    yacute    OK
+U+00FF        ÿ      ydieresis  ydieresis  ydieresis  ydieresis  OK
+U+20AC        €      Euro      Euro      Euro      Euro      OK
+U+20B9        ₹      IndianRupee  IndianRupee  IndianRupee  IndianRupee  OK
+
+Missing-character summary
+------------------------------------------------------------------------
+None. All required characters are mapped in all four weights.
