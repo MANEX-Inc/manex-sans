@@ -1,0 +1,33 @@
+MANEX SANS — COPYRIGHT AND USAGE NOTICE
+
+Typeface: MANEX Sans
+Foundry: MANEX Labs
+Copyright Holder: MANEX Labs
+Version: 1.0
+
+Copyright © 2026 MANEX Labs. All rights reserved.
+
+MANEX Sans is an original typeface family developed and maintained by MANEX Labs.
+
+Unless expressly authorized in writing by MANEX Labs, the following activities are prohibited:
+
+- Redistribution or repackaging of the font files.
+- Modification, adaptation, or creation of derivative font files.
+- Resale, sublicensing, or commercial redistribution.
+- Hosting or distributing modified versions of the typeface.
+- Claiming authorship or ownership of MANEX Sans.
+
+The MANEX Sans name, associated branding, and original font designs are the property of MANEX Labs, subject to applicable third-party rights and tool-generated asset terms.
+
+Permission for additional licensing or usage may be requested from MANEX Labs.
+
+This notice does not override any third-party licenses or rights applicable to components used in the font's creation.
+
+For licensing inquiries, contact MANEX Labs through its official communication channels.
+
+---
+
+MANEX Sans  
+Precision, with presence.
+
+© 2026 MANEX Labs. All rights reserved.
