@@ -1,0 +1,2500 @@
+MANEX Sans Validation Report
+========================================================================
+Generated: 2026-11-30T13:59:02.435882+00:00
+Original source: C:\Users\aksha\Downloads\MANEX Sans\MANEX-Sans-Regular.ttf
+
+Structural and metadata checks
+------------------------------------------------------------------------
+[PASS] original source uses 1000 UPM
+[PASS] original Regular path is distinct from completed Regular
+[PASS] Regular TTF opens
+[PASS] Regular uses 1000 UPM
+[PASS] name ID 1: 'MANEX Sans'
+[PASS] name ID 2: 'Regular'
+[PASS] name ID 4: 'MANEX Sans Regular'
+[PASS] name ID 6: 'MANEXSans-Regular'
+[PASS] name ID 16: 'MANEX Sans'
+[PASS] name ID 17: 'Regular'
+[PASS] version name record
+[PASS] unique font identifier
+[PASS] OS/2 weight class 400
+[PASS] vendor ID 'MNEX'
+[PASS] fsSelection 0xC0
+[PASS] head.macStyle
+[PASS] head.fontRevision
+[PASS] hhea vertical metrics
+[PASS] OS/2 typo metrics
+[PASS] OS/2 Windows metrics
+[PASS] Regular WOFF2 opens
+[PASS] Regular WOFF2 flavor is correct
+[PASS] Regular WOFF2 uses 1000 UPM
+[PASS] Medium TTF opens
+[PASS] Medium uses 1000 UPM
+[PASS] name ID 1: 'MANEX Sans'
+[PASS] name ID 2: 'Medium'
+[PASS] name ID 4: 'MANEX Sans Medium'
+[PASS] name ID 6: 'MANEXSans-Medium'
+[PASS] name ID 16: 'MANEX Sans'
+[PASS] name ID 17: 'Medium'
+[PASS] version name record
+[PASS] unique font identifier
+[PASS] OS/2 weight class 500
+[PASS] vendor ID 'MNEX'
+[PASS] fsSelection 0x80
+[PASS] head.macStyle
+[PASS] head.fontRevision
+[PASS] hhea vertical metrics
+[PASS] OS/2 typo metrics
+[PASS] OS/2 Windows metrics
+[PASS] Medium WOFF2 opens
+[PASS] Medium WOFF2 flavor is correct
+[PASS] Medium WOFF2 uses 1000 UPM
+[PASS] Semibold TTF opens
+[PASS] Semibold uses 1000 UPM
+[PASS] name ID 1: 'MANEX Sans'
+[PASS] name ID 2: 'Semibold'
+[PASS] name ID 4: 'MANEX Sans Semibold'
+[PASS] name ID 6: 'MANEXSans-Semibold'
+[PASS] name ID 16: 'MANEX Sans'
+[PASS] name ID 17: 'Semibold'
+[PASS] version name record
+[PASS] unique font identifier
+[PASS] OS/2 weight class 600
+[PASS] vendor ID 'MNEX'
+[PASS] fsSelection 0x80
+[PASS] head.macStyle
+[PASS] head.fontRevision
+[PASS] hhea vertical metrics
+[PASS] OS/2 typo metrics
+[PASS] OS/2 Windows metrics
+[PASS] Semibold WOFF2 opens
+[PASS] Semibold WOFF2 flavor is correct
+[PASS] Semibold WOFF2 uses 1000 UPM
+[PASS] Bold TTF opens
+[PASS] Bold uses 1000 UPM
+[PASS] name ID 1: 'MANEX Sans'
+[PASS] name ID 2: 'Bold'
+[PASS] name ID 4: 'MANEX Sans Bold'
+[PASS] name ID 6: 'MANEXSans-Bold'
+[PASS] name ID 16: 'MANEX Sans'
+[PASS] name ID 17: 'Bold'
+[PASS] version name record
+[PASS] unique font identifier
+[PASS] OS/2 weight class 700
+[PASS] vendor ID 'MNEX'
+[PASS] fsSelection 0xA0
+[PASS] head.macStyle
+[PASS] head.fontRevision
+[PASS] hhea vertical metrics
+[PASS] OS/2 typo metrics
+[PASS] OS/2 Windows metrics
+[PASS] Bold WOFF2 opens
+[PASS] Bold WOFF2 flavor is correct
+[PASS] Bold WOFF2 uses 1000 UPM
+[PASS] original glyph .notdef retained in Regular
+[PASS] original metrics preserved for .notdef
+[PASS] original outline preserved for .notdef
+[PASS] original glyph .null retained in Regular
+[PASS] original metrics preserved for .null
+[PASS] original outline preserved for .null
+[PASS] original glyph nonmarkingreturn retained in Regular
+[PASS] original metrics preserved for nonmarkingreturn
+[PASS] original outline preserved for nonmarkingreturn
+[PASS] original glyph space retained in Regular
+[PASS] original metrics preserved for space
+[PASS] original outline preserved for space
+[PASS] original glyph exclam retained in Regular
+[PASS] original metrics preserved for exclam
+[PASS] original outline preserved for exclam
+[PASS] original glyph quotedbl retained in Regular
+[PASS] original metrics preserved for quotedbl
+[PASS] original outline preserved for quotedbl
+[PASS] original glyph quotesingle retained in Regular
+[PASS] original metrics preserved for quotesingle
+[PASS] original outline preserved for quotesingle
+[PASS] original glyph comma retained in Regular
+[PASS] original metrics preserved for comma
+[PASS] original outline preserved for comma
+[PASS] original glyph hyphen retained in Regular
+[PASS] original metrics preserved for hyphen
+[PASS] original outline preserved for hyphen
+[PASS] original glyph period retained in Regular
+[PASS] original metrics preserved for period
+[PASS] original outline preserved for period
+[PASS] original glyph zero retained in Regular
+[PASS] original metrics preserved for zero
+[PASS] original outline preserved for zero
+[PASS] original glyph one retained in Regular
+[PASS] original metrics preserved for one
+[PASS] original outline preserved for one
+[PASS] original glyph two retained in Regular
+[PASS] original metrics preserved for two
+[PASS] original outline preserved for two
+[PASS] original glyph three retained in Regular
+[PASS] original metrics preserved for three
+[PASS] original outline preserved for three
+[PASS] original glyph four retained in Regular
+[PASS] original metrics preserved for four
+[PASS] original outline preserved for four
+[PASS] original glyph five retained in Regular
+[PASS] original metrics preserved for five
+[PASS] original outline preserved for five
+[PASS] original glyph six retained in Regular
+[PASS] original metrics preserved for six
+[PASS] original outline preserved for six
+[PASS] original glyph seven retained in Regular
+[PASS] original metrics preserved for seven
+[PASS] original outline preserved for seven
+[PASS] original glyph eight retained in Regular
+[PASS] original metrics preserved for eight
+[PASS] original outline preserved for eight
+[PASS] original glyph nine retained in Regular
+[PASS] original metrics preserved for nine
+[PASS] original outline preserved for nine
+[PASS] original glyph colon retained in Regular
+[PASS] original metrics preserved for colon
+[PASS] original outline preserved for colon
+[PASS] original glyph semicolon retained in Regular
+[PASS] original metrics preserved for semicolon
+[PASS] original outline preserved for semicolon
+[PASS] original glyph equal retained in Regular
+[PASS] original metrics preserved for equal
+[PASS] original outline preserved for equal
+[PASS] original glyph question retained in Regular
+[PASS] original metrics preserved for question
+[PASS] original outline preserved for question
+[PASS] original glyph A retained in Regular
+[PASS] original metrics preserved for A
+[PASS] original outline preserved for A
+[PASS] original glyph B retained in Regular
+[PASS] original metrics preserved for B
+[PASS] original outline preserved for B
+[PASS] original glyph C retained in Regular
+[PASS] original metrics preserved for C
+[PASS] original outline preserved for C
+[PASS] original glyph D retained in Regular
+[PASS] original metrics preserved for D
+[PASS] original outline preserved for D
+[PASS] original glyph E retained in Regular
+[PASS] original metrics preserved for E
+[PASS] original outline preserved for E
+[PASS] original glyph F retained in Regular
+[PASS] original metrics preserved for F
+[PASS] original outline preserved for F
+[PASS] original glyph G retained in Regular
+[PASS] original metrics preserved for G
+[PASS] original outline preserved for G
+[PASS] original glyph H retained in Regular
+[PASS] original metrics preserved for H
+[PASS] original outline preserved for H
+[PASS] original glyph I retained in Regular
+[PASS] original metrics preserved for I
+[PASS] original outline preserved for I
+[PASS] original glyph J retained in Regular
+[PASS] original metrics preserved for J
+[PASS] original outline preserved for J
+[PASS] original glyph K retained in Regular
+[PASS] original metrics preserved for K
+[PASS] original outline preserved for K
+[PASS] original glyph L retained in Regular
+[PASS] original metrics preserved for L
+[PASS] original outline preserved for L
+[PASS] original glyph M retained in Regular
+[PASS] original metrics preserved for M
+[PASS] original outline preserved for M
+[PASS] original glyph N retained in Regular
+[PASS] original metrics preserved for N
+[PASS] original outline preserved for N
+[PASS] original glyph O retained in Regular
+[PASS] original metrics preserved for O
+[PASS] original outline preserved for O
+[PASS] original glyph P retained in Regular
+[PASS] original metrics preserved for P
+[PASS] original outline preserved for P
+[PASS] original glyph Q retained in Regular
+[PASS] original metrics preserved for Q
+[PASS] original outline preserved for Q
+[PASS] original glyph R retained in Regular
+[PASS] original metrics preserved for R
+[PASS] original outline preserved for R
+[PASS] original glyph S retained in Regular
+[PASS] original metrics preserved for S
+[PASS] original outline preserved for S
+[PASS] original glyph T retained in Regular
+[PASS] original metrics preserved for T
+[PASS] original outline preserved for T
+[PASS] original glyph U retained in Regular
+[PASS] original metrics preserved for U
+[PASS] original outline preserved for U
+[PASS] original glyph V retained in Regular
+[PASS] original metrics preserved for V
+[PASS] original outline preserved for V
+[PASS] original glyph W retained in Regular
+[PASS] original metrics preserved for W
+[PASS] original outline preserved for W
+[PASS] original glyph X retained in Regular
+[PASS] original metrics preserved for X
+[PASS] original outline preserved for X
+[PASS] original glyph Y retained in Regular
+[PASS] original metrics preserved for Y
+[PASS] original outline preserved for Y
+[PASS] original glyph Z retained in Regular
+[PASS] original metrics preserved for Z
+[PASS] original outline preserved for Z
+[PASS] original glyph underscore retained in Regular
+[PASS] original metrics preserved for underscore
+[PASS] original outline preserved for underscore
+[PASS] original glyph a retained in Regular
+[PASS] original metrics preserved for a
+[PASS] original outline preserved for a
+[PASS] original glyph b retained in Regular
+[PASS] original metrics preserved for b
+[PASS] original outline preserved for b
+[PASS] original glyph c retained in Regular
+[PASS] original metrics preserved for c
+[PASS] original outline preserved for c
+[PASS] original glyph d retained in Regular
+[PASS] original metrics preserved for d
+[PASS] original outline preserved for d
+[PASS] original glyph e retained in Regular
+[PASS] original metrics preserved for e
+[PASS] original outline preserved for e
+[PASS] original glyph f retained in Regular
+[PASS] original metrics preserved for f
+[PASS] original outline preserved for f
+[PASS] original glyph g retained in Regular
+[PASS] original metrics preserved for g
+[PASS] original outline preserved for g
+[PASS] original glyph h retained in Regular
+[PASS] original metrics preserved for h
+[PASS] original outline preserved for h
+[PASS] original glyph i retained in Regular
+[PASS] original metrics preserved for i
+[PASS] original outline preserved for i
+[PASS] original glyph j retained in Regular
+[PASS] original metrics preserved for j
+[PASS] original outline preserved for j
+[PASS] original glyph k retained in Regular
+[PASS] original metrics preserved for k
+[PASS] original outline preserved for k
+[PASS] original glyph l retained in Regular
+[PASS] original metrics preserved for l
+[PASS] original outline preserved for l
+[PASS] original glyph m retained in Regular
+[PASS] original metrics preserved for m
+[PASS] original outline preserved for m
+[PASS] original glyph n retained in Regular
+[PASS] original metrics preserved for n
+[PASS] original outline preserved for n
+[PASS] original glyph o retained in Regular
+[PASS] original metrics preserved for o
+[PASS] original outline preserved for o
+[PASS] original glyph p retained in Regular
+[PASS] original metrics preserved for p
+[PASS] original outline preserved for p
+[PASS] original glyph q retained in Regular
+[PASS] original metrics preserved for q
+[PASS] original outline preserved for q
+[PASS] original glyph r retained in Regular
+[PASS] original metrics preserved for r
+[PASS] original outline preserved for r
+[PASS] original glyph s retained in Regular
+[PASS] original metrics preserved for s
+[PASS] original outline preserved for s
+[PASS] original glyph t retained in Regular
+[PASS] original metrics preserved for t
+[PASS] original outline preserved for t
+[PASS] original glyph u retained in Regular
+[PASS] original metrics preserved for u
+[PASS] original outline preserved for u
+[PASS] original glyph v retained in Regular
+[PASS] original metrics preserved for v
+[PASS] original outline preserved for v
+[PASS] original glyph w retained in Regular
+[PASS] original metrics preserved for w
+[PASS] original outline preserved for w
+[PASS] original glyph x retained in Regular
+[PASS] original metrics preserved for x
+[PASS] original outline preserved for x
+[PASS] original glyph y retained in Regular
+[PASS] original metrics preserved for y
+[PASS] original outline preserved for y
+[PASS] original glyph z retained in Regular
+[PASS] original metrics preserved for z
+[PASS] original outline preserved for z
+[PASS] original glyph uni00A0 retained in Regular
+[PASS] original metrics preserved for uni00A0
+[PASS] original outline preserved for uni00A0
+[PASS] original glyph exclamdown retained in Regular
+[PASS] original metrics preserved for exclamdown
+[PASS] original outline preserved for exclamdown
+[PASS] original glyph ordfeminine retained in Regular
+[PASS] original metrics preserved for ordfeminine
+[PASS] original outline preserved for ordfeminine
+[PASS] original glyph periodcentered retained in Regular
+[PASS] original metrics preserved for periodcentered
+[PASS] original outline preserved for periodcentered
+[PASS] original glyph ordmasculine retained in Regular
+[PASS] original metrics preserved for ordmasculine
+[PASS] original outline preserved for ordmasculine
+[PASS] original glyph questiondown retained in Regular
+[PASS] original metrics preserved for questiondown
+[PASS] original outline preserved for questiondown
+[PASS] original glyph divide retained in Regular
+[PASS] original metrics preserved for divide
+[PASS] original outline preserved for divide
+[PASS] original glyph endash retained in Regular
+[PASS] original metrics preserved for endash
+[PASS] original outline preserved for endash
+[PASS] original glyph emdash retained in Regular
+[PASS] original metrics preserved for emdash
+[PASS] original outline preserved for emdash
+[PASS] original glyph quoteleft retained in Regular
+[PASS] original metrics preserved for quoteleft
+[PASS] original outline preserved for quoteleft
+[PASS] original glyph quoteright retained in Regular
+[PASS] original metrics preserved for quoteright
+[PASS] original outline preserved for quoteright
+[PASS] original glyph quotesinglbase retained in Regular
+[PASS] original metrics preserved for quotesinglbase
+[PASS] original outline preserved for quotesinglbase
+[PASS] original glyph quotedblleft retained in Regular
+[PASS] original metrics preserved for quotedblleft
+[PASS] original outline preserved for quotedblleft
+[PASS] original glyph quotedblright retained in Regular
+[PASS] original metrics preserved for quotedblright
+[PASS] original outline preserved for quotedblright
+[PASS] original glyph quotedblbase retained in Regular
+[PASS] original metrics preserved for quotedblbase
+[PASS] original outline preserved for quotedblbase
+[PASS] original glyph bullet retained in Regular
+[PASS] original metrics preserved for bullet
+[PASS] original outline preserved for bullet
+[PASS] original glyph ellipsis retained in Regular
+[PASS] original metrics preserved for ellipsis
+[PASS] original outline preserved for ellipsis
+[PASS] original glyph trademark retained in Regular
+[PASS] original metrics preserved for trademark
+[PASS] original outline preserved for trademark
+[PASS] original glyph minus retained in Regular
+[PASS] original metrics preserved for minus
+[PASS] original outline preserved for minus
+[PASS] original glyph uni25CC retained in Regular
+[PASS] original metrics preserved for uni25CC
+[PASS] original outline preserved for uni25CC
+[PASS] original glyph idotaccent retained in Regular
+[PASS] original metrics preserved for idotaccent
+[PASS] original outline preserved for idotaccent
+[PASS] original glyph periodcentered.loclCAT retained in Regular
+[PASS] original metrics preserved for periodcentered.loclCAT
+[PASS] original outline preserved for periodcentered.loclCAT
+[PASS] original glyph periodcentered.loclCAT.case retained in Regular
+[PASS] original metrics preserved for periodcentered.loclCAT.case
+[PASS] original outline preserved for periodcentered.loclCAT.case
+[PASS] original mapping U+0020 preserved
+[PASS] original mapping U+0021 preserved
+[PASS] original mapping U+0022 preserved
+[PASS] original mapping U+0027 preserved
+[PASS] original mapping U+002C preserved
+[PASS] original mapping U+002D preserved
+[PASS] original mapping U+002E preserved
+[PASS] original mapping U+0030 preserved
+[PASS] original mapping U+0031 preserved
+[PASS] original mapping U+0032 preserved
+[PASS] original mapping U+0033 preserved
+[PASS] original mapping U+0034 preserved
+[PASS] original mapping U+0035 preserved
+[PASS] original mapping U+0036 preserved
+[PASS] original mapping U+0037 preserved
+[PASS] original mapping U+0038 preserved
+[PASS] original mapping U+0039 preserved
+[PASS] original mapping U+003A preserved
+[PASS] original mapping U+003B preserved
+[PASS] original mapping U+003D preserved
+[PASS] original mapping U+003F preserved
+[PASS] original mapping U+0041 preserved
+[PASS] original mapping U+0042 preserved
+[PASS] original mapping U+0043 preserved
+[PASS] original mapping U+0044 preserved
+[PASS] original mapping U+0045 preserved
+[PASS] original mapping U+0046 preserved
+[PASS] original mapping U+0047 preserved
+[PASS] original mapping U+0048 preserved
+[PASS] original mapping U+0049 preserved
+[PASS] original mapping U+004A preserved
+[PASS] original mapping U+004B preserved
+[PASS] original mapping U+004C preserved
+[PASS] original mapping U+004D preserved
+[PASS] original mapping U+004E preserved
+[PASS] original mapping U+004F preserved
+[PASS] original mapping U+0050 preserved
+[PASS] original mapping U+0051 preserved
+[PASS] original mapping U+0052 preserved
+[PASS] original mapping U+0053 preserved
+[PASS] original mapping U+0054 preserved
+[PASS] original mapping U+0055 preserved
+[PASS] original mapping U+0056 preserved
+[PASS] original mapping U+0057 preserved
+[PASS] original mapping U+0058 preserved
+[PASS] original mapping U+0059 preserved
+[PASS] original mapping U+005A preserved
+[PASS] original mapping U+005F preserved
+[PASS] original mapping U+0061 preserved
+[PASS] original mapping U+0062 preserved
+[PASS] original mapping U+0063 preserved
+[PASS] original mapping U+0064 preserved
+[PASS] original mapping U+0065 preserved
+[PASS] original mapping U+0066 preserved
+[PASS] original mapping U+0067 preserved
+[PASS] original mapping U+0068 preserved
+[PASS] original mapping U+0069 preserved
+[PASS] original mapping U+006A preserved
+[PASS] original mapping U+006B preserved
+[PASS] original mapping U+006C preserved
+[PASS] original mapping U+006D preserved
+[PASS] original mapping U+006E preserved
+[PASS] original mapping U+006F preserved
+[PASS] original mapping U+0070 preserved
+[PASS] original mapping U+0071 preserved
+[PASS] original mapping U+0072 preserved
+[PASS] original mapping U+0073 preserved
+[PASS] original mapping U+0074 preserved
+[PASS] original mapping U+0075 preserved
+[PASS] original mapping U+0076 preserved
+[PASS] original mapping U+0077 preserved
+[PASS] original mapping U+0078 preserved
+[PASS] original mapping U+0079 preserved
+[PASS] original mapping U+007A preserved
+[PASS] original mapping U+00A0 preserved
+[PASS] original mapping U+00A1 preserved
+[PASS] original mapping U+00AA preserved
+[PASS] original mapping U+00B7 preserved
+[PASS] original mapping U+00BA preserved
+[PASS] original mapping U+00BF preserved
+[PASS] original mapping U+00F7 preserved
+[PASS] original mapping U+2013 preserved
+[PASS] original mapping U+2014 preserved
+[PASS] original mapping U+2018 preserved
+[PASS] original mapping U+2019 preserved
+[PASS] original mapping U+201A preserved
+[PASS] original mapping U+201C preserved
+[PASS] original mapping U+201D preserved
+[PASS] original mapping U+201E preserved
+[PASS] original mapping U+2022 preserved
+[PASS] original mapping U+2026 preserved
+[PASS] original mapping U+2122 preserved
+[PASS] original mapping U+2212 preserved
+[PASS] original mapping U+25CC preserved
+[PASS] Regular glyph order matches Regular
+[PASS] Regular coverage matches Regular
+[PASS] Regular advance width matches Regular for .notdef
+[PASS] Regular advance width matches Regular for .null
+[PASS] Regular advance width matches Regular for nonmarkingreturn
+[PASS] Regular advance width matches Regular for space
+[PASS] Regular advance width matches Regular for exclam
+[PASS] Regular advance width matches Regular for quotedbl
+[PASS] Regular advance width matches Regular for numbersign
+[PASS] Regular advance width matches Regular for dollar
+[PASS] Regular advance width matches Regular for percent
+[PASS] Regular advance width matches Regular for ampersand
+[PASS] Regular advance width matches Regular for quotesingle
+[PASS] Regular advance width matches Regular for parenleft
+[PASS] Regular advance width matches Regular for parenright
+[PASS] Regular advance width matches Regular for asterisk
+[PASS] Regular advance width matches Regular for plus
+[PASS] Regular advance width matches Regular for comma
+[PASS] Regular advance width matches Regular for hyphen
+[PASS] Regular advance width matches Regular for period
+[PASS] Regular advance width matches Regular for slash
+[PASS] Regular advance width matches Regular for zero
+[PASS] Regular advance width matches Regular for one
+[PASS] Regular advance width matches Regular for two
+[PASS] Regular advance width matches Regular for three
+[PASS] Regular advance width matches Regular for four
+[PASS] Regular advance width matches Regular for five
+[PASS] Regular advance width matches Regular for six
+[PASS] Regular advance width matches Regular for seven
+[PASS] Regular advance width matches Regular for eight
+[PASS] Regular advance width matches Regular for nine
+[PASS] Regular advance width matches Regular for colon
+[PASS] Regular advance width matches Regular for semicolon
+[PASS] Regular advance width matches Regular for less
+[PASS] Regular advance width matches Regular for equal
+[PASS] Regular advance width matches Regular for greater
+[PASS] Regular advance width matches Regular for question
+[PASS] Regular advance width matches Regular for at
+[PASS] Regular advance width matches Regular for A
+[PASS] Regular advance width matches Regular for B
+[PASS] Regular advance width matches Regular for C
+[PASS] Regular advance width matches Regular for D
+[PASS] Regular advance width matches Regular for E
+[PASS] Regular advance width matches Regular for F
+[PASS] Regular advance width matches Regular for G
+[PASS] Regular advance width matches Regular for H
+[PASS] Regular advance width matches Regular for I
+[PASS] Regular advance width matches Regular for J
+[PASS] Regular advance width matches Regular for K
+[PASS] Regular advance width matches Regular for L
+[PASS] Regular advance width matches Regular for M
+[PASS] Regular advance width matches Regular for N
+[PASS] Regular advance width matches Regular for O
+[PASS] Regular advance width matches Regular for P
+[PASS] Regular advance width matches Regular for Q
+[PASS] Regular advance width matches Regular for R
+[PASS] Regular advance width matches Regular for S
+[PASS] Regular advance width matches Regular for T
+[PASS] Regular advance width matches Regular for U
+[PASS] Regular advance width matches Regular for V
+[PASS] Regular advance width matches Regular for W
+[PASS] Regular advance width matches Regular for X
+[PASS] Regular advance width matches Regular for Y
+[PASS] Regular advance width matches Regular for Z
+[PASS] Regular advance width matches Regular for bracketleft
+[PASS] Regular advance width matches Regular for backslash
+[PASS] Regular advance width matches Regular for bracketright
+[PASS] Regular advance width matches Regular for asciicircum
+[PASS] Regular advance width matches Regular for underscore
+[PASS] Regular advance width matches Regular for a
+[PASS] Regular advance width matches Regular for b
+[PASS] Regular advance width matches Regular for c
+[PASS] Regular advance width matches Regular for d
+[PASS] Regular advance width matches Regular for e
+[PASS] Regular advance width matches Regular for f
+[PASS] Regular advance width matches Regular for g
+[PASS] Regular advance width matches Regular for h
+[PASS] Regular advance width matches Regular for i
+[PASS] Regular advance width matches Regular for j
+[PASS] Regular advance width matches Regular for k
+[PASS] Regular advance width matches Regular for l
+[PASS] Regular advance width matches Regular for m
+[PASS] Regular advance width matches Regular for n
+[PASS] Regular advance width matches Regular for o
+[PASS] Regular advance width matches Regular for p
+[PASS] Regular advance width matches Regular for q
+[PASS] Regular advance width matches Regular for r
+[PASS] Regular advance width matches Regular for s
+[PASS] Regular advance width matches Regular for t
+[PASS] Regular advance width matches Regular for u
+[PASS] Regular advance width matches Regular for v
+[PASS] Regular advance width matches Regular for w
+[PASS] Regular advance width matches Regular for x
+[PASS] Regular advance width matches Regular for y
+[PASS] Regular advance width matches Regular for z
+[PASS] Regular advance width matches Regular for braceleft
+[PASS] Regular advance width matches Regular for bar
+[PASS] Regular advance width matches Regular for braceright
+[PASS] Regular advance width matches Regular for asciitilde
+[PASS] Regular advance width matches Regular for uni00A0
+[PASS] Regular advance width matches Regular for exclamdown
+[PASS] Regular advance width matches Regular for cent
+[PASS] Regular advance width matches Regular for sterling
+[PASS] Regular advance width matches Regular for currency
+[PASS] Regular advance width matches Regular for yen
+[PASS] Regular advance width matches Regular for section
+[PASS] Regular advance width matches Regular for copyright
+[PASS] Regular advance width matches Regular for ordfeminine
+[PASS] Regular advance width matches Regular for notsign
+[PASS] Regular advance width matches Regular for registered
+[PASS] Regular advance width matches Regular for degree
+[PASS] Regular advance width matches Regular for plusminus
+[PASS] Regular advance width matches Regular for twosuperior
+[PASS] Regular advance width matches Regular for threesuperior
+[PASS] Regular advance width matches Regular for mu
+[PASS] Regular advance width matches Regular for paragraph
+[PASS] Regular advance width matches Regular for periodcentered
+[PASS] Regular advance width matches Regular for onesuperior
+[PASS] Regular advance width matches Regular for ordmasculine
+[PASS] Regular advance width matches Regular for onequarter
+[PASS] Regular advance width matches Regular for onehalf
+[PASS] Regular advance width matches Regular for threequarters
+[PASS] Regular advance width matches Regular for questiondown
+[PASS] Regular advance width matches Regular for Agrave
+[PASS] Regular advance width matches Regular for Aacute
+[PASS] Regular advance width matches Regular for Acircumflex
+[PASS] Regular advance width matches Regular for Atilde
+[PASS] Regular advance width matches Regular for Adieresis
+[PASS] Regular advance width matches Regular for Aring
+[PASS] Regular advance width matches Regular for AE
+[PASS] Regular advance width matches Regular for Ccedilla
+[PASS] Regular advance width matches Regular for Egrave
+[PASS] Regular advance width matches Regular for Eacute
+[PASS] Regular advance width matches Regular for Ecircumflex
+[PASS] Regular advance width matches Regular for Edieresis
+[PASS] Regular advance width matches Regular for Igrave
+[PASS] Regular advance width matches Regular for Iacute
+[PASS] Regular advance width matches Regular for Icircumflex
+[PASS] Regular advance width matches Regular for Idieresis
+[PASS] Regular advance width matches Regular for Ntilde
+[PASS] Regular advance width matches Regular for Ograve
+[PASS] Regular advance width matches Regular for Oacute
+[PASS] Regular advance width matches Regular for Ocircumflex
+[PASS] Regular advance width matches Regular for Otilde
+[PASS] Regular advance width matches Regular for Odieresis
+[PASS] Regular advance width matches Regular for multiply
+[PASS] Regular advance width matches Regular for Oslash
+[PASS] Regular advance width matches Regular for Ugrave
+[PASS] Regular advance width matches Regular for Uacute
+[PASS] Regular advance width matches Regular for Ucircumflex
+[PASS] Regular advance width matches Regular for Udieresis
+[PASS] Regular advance width matches Regular for Yacute
+[PASS] Regular advance width matches Regular for agrave
+[PASS] Regular advance width matches Regular for aacute
+[PASS] Regular advance width matches Regular for acircumflex
+[PASS] Regular advance width matches Regular for atilde
+[PASS] Regular advance width matches Regular for adieresis
+[PASS] Regular advance width matches Regular for aring
+[PASS] Regular advance width matches Regular for ae
+[PASS] Regular advance width matches Regular for ccedilla
+[PASS] Regular advance width matches Regular for egrave
+[PASS] Regular advance width matches Regular for eacute
+[PASS] Regular advance width matches Regular for ecircumflex
+[PASS] Regular advance width matches Regular for edieresis
+[PASS] Regular advance width matches Regular for igrave
+[PASS] Regular advance width matches Regular for iacute
+[PASS] Regular advance width matches Regular for icircumflex
+[PASS] Regular advance width matches Regular for idieresis
+[PASS] Regular advance width matches Regular for ntilde
+[PASS] Regular advance width matches Regular for ograve
+[PASS] Regular advance width matches Regular for oacute
+[PASS] Regular advance width matches Regular for ocircumflex
+[PASS] Regular advance width matches Regular for otilde
+[PASS] Regular advance width matches Regular for odieresis
+[PASS] Regular advance width matches Regular for divide
+[PASS] Regular advance width matches Regular for oslash
+[PASS] Regular advance width matches Regular for ugrave
+[PASS] Regular advance width matches Regular for uacute
+[PASS] Regular advance width matches Regular for ucircumflex
+[PASS] Regular advance width matches Regular for udieresis
+[PASS] Regular advance width matches Regular for yacute
+[PASS] Regular advance width matches Regular for ydieresis
+[PASS] Regular advance width matches Regular for dotlessi
+[PASS] Regular advance width matches Regular for endash
+[PASS] Regular advance width matches Regular for emdash
+[PASS] Regular advance width matches Regular for quoteleft
+[PASS] Regular advance width matches Regular for quoteright
+[PASS] Regular advance width matches Regular for quotesinglbase
+[PASS] Regular advance width matches Regular for quotedblleft
+[PASS] Regular advance width matches Regular for quotedblright
+[PASS] Regular advance width matches Regular for quotedblbase
+[PASS] Regular advance width matches Regular for bullet
+[PASS] Regular advance width matches Regular for ellipsis
+[PASS] Regular advance width matches Regular for Euro
+[PASS] Regular advance width matches Regular for IndianRupee
+[PASS] Regular advance width matches Regular for trademark
+[PASS] Regular advance width matches Regular for minus
+[PASS] Regular advance width matches Regular for uni25CC
+[PASS] Regular advance width matches Regular for idotaccent
+[PASS] Regular advance width matches Regular for periodcentered.loclCAT
+[PASS] Regular advance width matches Regular for periodcentered.loclCAT.case
+[PASS] Regular advance width matches Regular for grave.cap
+[PASS] Regular advance width matches Regular for acute.cap
+[PASS] Regular advance width matches Regular for circumflex.cap
+[PASS] Regular advance width matches Regular for tilde.cap
+[PASS] Regular advance width matches Regular for dieresis.cap
+[PASS] Regular advance width matches Regular for ring.cap
+[PASS] Regular advance width matches Regular for cedilla.cap
+[PASS] Regular U+0021 has outlines
+[PASS] Regular U+0022 has outlines
+[PASS] Regular U+0023 has outlines
+[PASS] Regular U+0024 has outlines
+[PASS] Regular U+0025 has outlines
+[PASS] Regular U+0026 has outlines
+[PASS] Regular U+0027 has outlines
+[PASS] Regular U+0028 has outlines
+[PASS] Regular U+0029 has outlines
+[PASS] Regular U+002A has outlines
+[PASS] Regular U+002B has outlines
+[PASS] Regular U+002C has outlines
+[PASS] Regular U+002D has outlines
+[PASS] Regular U+002E has outlines
+[PASS] Regular U+002F has outlines
+[PASS] Regular U+0030 has outlines
+[PASS] Regular U+0031 has outlines
+[PASS] Regular U+0032 has outlines
+[PASS] Regular U+0033 has outlines
+[PASS] Regular U+0034 has outlines
+[PASS] Regular U+0035 has outlines
+[PASS] Regular U+0036 has outlines
+[PASS] Regular U+0037 has outlines
+[PASS] Regular U+0038 has outlines
+[PASS] Regular U+0039 has outlines
+[PASS] Regular U+003A has outlines
+[PASS] Regular U+003B has outlines
+[PASS] Regular U+003C has outlines
+[PASS] Regular U+003D has outlines
+[PASS] Regular U+003E has outlines
+[PASS] Regular U+003F has outlines
+[PASS] Regular U+0040 has outlines
+[PASS] Regular U+0041 has outlines
+[PASS] Regular U+0042 has outlines
+[PASS] Regular U+0043 has outlines
+[PASS] Regular U+0044 has outlines
+[PASS] Regular U+0045 has outlines
+[PASS] Regular U+0046 has outlines
+[PASS] Regular U+0047 has outlines
+[PASS] Regular U+0048 has outlines
+[PASS] Regular U+0049 has outlines
+[PASS] Regular U+004A has outlines
+[PASS] Regular U+004B has outlines
+[PASS] Regular U+004C has outlines
+[PASS] Regular U+004D has outlines
+[PASS] Regular U+004E has outlines
+[PASS] Regular U+004F has outlines
+[PASS] Regular U+0050 has outlines
+[PASS] Regular U+0051 has outlines
+[PASS] Regular U+0052 has outlines
+[PASS] Regular U+0053 has outlines
+[PASS] Regular U+0054 has outlines
+[PASS] Regular U+0055 has outlines
+[PASS] Regular U+0056 has outlines
+[PASS] Regular U+0057 has outlines
+[PASS] Regular U+0058 has outlines
+[PASS] Regular U+0059 has outlines
+[PASS] Regular U+005A has outlines
+[PASS] Regular U+005B has outlines
+[PASS] Regular U+005C has outlines
+[PASS] Regular U+005D has outlines
+[PASS] Regular U+005E has outlines
+[PASS] Regular U+005F has outlines
+[PASS] Regular U+0061 has outlines
+[PASS] Regular U+0062 has outlines
+[PASS] Regular U+0063 has outlines
+[PASS] Regular U+0064 has outlines
+[PASS] Regular U+0065 has outlines
+[PASS] Regular U+0066 has outlines
+[PASS] Regular U+0067 has outlines
+[PASS] Regular U+0068 has outlines
+[PASS] Regular U+0069 has outlines
+[PASS] Regular U+006A has outlines
+[PASS] Regular U+006B has outlines
+[PASS] Regular U+006C has outlines
+[PASS] Regular U+006D has outlines
+[PASS] Regular U+006E has outlines
+[PASS] Regular U+006F has outlines
+[PASS] Regular U+0070 has outlines
+[PASS] Regular U+0071 has outlines
+[PASS] Regular U+0072 has outlines
+[PASS] Regular U+0073 has outlines
+[PASS] Regular U+0074 has outlines
+[PASS] Regular U+0075 has outlines
+[PASS] Regular U+0076 has outlines
+[PASS] Regular U+0077 has outlines
+[PASS] Regular U+0078 has outlines
+[PASS] Regular U+0079 has outlines
+[PASS] Regular U+007A has outlines
+[PASS] Regular U+007B has outlines
+[PASS] Regular U+007C has outlines
+[PASS] Regular U+007D has outlines
+[PASS] Regular U+007E has outlines
+[PASS] Regular U+00A1 has outlines
+[PASS] Regular U+00A2 has outlines
+[PASS] Regular U+00A3 has outlines
+[PASS] Regular U+00A4 has outlines
+[PASS] Regular U+00A5 has outlines
+[PASS] Regular U+00A7 has outlines
+[PASS] Regular U+00A9 has outlines
+[PASS] Regular U+00AA has outlines
+[PASS] Regular U+00AC has outlines
+[PASS] Regular U+00AE has outlines
+[PASS] Regular U+00B0 has outlines
+[PASS] Regular U+00B1 has outlines
+[PASS] Regular U+00B2 has outlines
+[PASS] Regular U+00B3 has outlines
+[PASS] Regular U+00B5 has outlines
+[PASS] Regular U+00B6 has outlines
+[PASS] Regular U+00B7 has outlines
+[PASS] Regular U+00B9 has outlines
+[PASS] Regular U+00BA has outlines
+[PASS] Regular U+00BC has outlines
+[PASS] Regular U+00BD has outlines
+[PASS] Regular U+00BE has outlines
+[PASS] Regular U+00BF has outlines
+[PASS] Regular U+00C0 has outlines
+[PASS] Regular U+00C1 has outlines
+[PASS] Regular U+00C2 has outlines
+[PASS] Regular U+00C3 has outlines
+[PASS] Regular U+00C4 has outlines
+[PASS] Regular U+00C5 has outlines
+[PASS] Regular U+00C6 has outlines
+[PASS] Regular U+00C7 has outlines
+[PASS] Regular U+00C8 has outlines
+[PASS] Regular U+00C9 has outlines
+[PASS] Regular U+00CA has outlines
+[PASS] Regular U+00CB has outlines
+[PASS] Regular U+00CC has outlines
+[PASS] Regular U+00CD has outlines
+[PASS] Regular U+00CE has outlines
+[PASS] Regular U+00CF has outlines
+[PASS] Regular U+00D1 has outlines
+[PASS] Regular U+00D2 has outlines
+[PASS] Regular U+00D3 has outlines
+[PASS] Regular U+00D4 has outlines
+[PASS] Regular U+00D5 has outlines
+[PASS] Regular U+00D6 has outlines
+[PASS] Regular U+00D7 has outlines
+[PASS] Regular U+00D8 has outlines
+[PASS] Regular U+00D9 has outlines
+[PASS] Regular U+00DA has outlines
+[PASS] Regular U+00DB has outlines
+[PASS] Regular U+00DC has outlines
+[PASS] Regular U+00DD has outlines
+[PASS] Regular U+00E0 has outlines
+[PASS] Regular U+00E1 has outlines
+[PASS] Regular U+00E2 has outlines
+[PASS] Regular U+00E3 has outlines
+[PASS] Regular U+00E4 has outlines
+[PASS] Regular U+00E5 has outlines
+[PASS] Regular U+00E6 has outlines
+[PASS] Regular U+00E7 has outlines
+[PASS] Regular U+00E8 has outlines
+[PASS] Regular U+00E9 has outlines
+[PASS] Regular U+00EA has outlines
+[PASS] Regular U+00EB has outlines
+[PASS] Regular U+00EC has outlines
+[PASS] Regular U+00ED has outlines
+[PASS] Regular U+00EE has outlines
+[PASS] Regular U+00EF has outlines
+[PASS] Regular U+00F1 has outlines
+[PASS] Regular U+00F2 has outlines
+[PASS] Regular U+00F3 has outlines
+[PASS] Regular U+00F4 has outlines
+[PASS] Regular U+00F5 has outlines
+[PASS] Regular U+00F6 has outlines
+[PASS] Regular U+00F7 has outlines
+[PASS] Regular U+00F8 has outlines
+[PASS] Regular U+00F9 has outlines
+[PASS] Regular U+00FA has outlines
+[PASS] Regular U+00FB has outlines
+[PASS] Regular U+00FC has outlines
+[PASS] Regular U+00FD has outlines
+[PASS] Regular U+00FF has outlines
+[PASS] Regular U+0131 has outlines
+[PASS] Regular U+2013 has outlines
+[PASS] Regular U+2014 has outlines
+[PASS] Regular U+2018 has outlines
+[PASS] Regular U+2019 has outlines
+[PASS] Regular U+201A has outlines
+[PASS] Regular U+201C has outlines
+[PASS] Regular U+201D has outlines
+[PASS] Regular U+201E has outlines
+[PASS] Regular U+2022 has outlines
+[PASS] Regular U+2026 has outlines
+[PASS] Regular U+20AC has outlines
+[PASS] Regular U+20B9 has outlines
+[PASS] Regular U+2122 has outlines
+[PASS] Regular U+2212 has outlines
+[PASS] Regular U+25CC has outlines
+[PASS] Regular maps '#'
+[PASS] Regular maps '$'
+[PASS] Regular maps '%'
+[PASS] Regular maps '&'
+[PASS] Regular maps '('
+[PASS] Regular maps ')'
+[PASS] Regular maps '*'
+[PASS] Regular maps '+'
+[PASS] Regular maps '/'
+[PASS] Regular maps '<'
+[PASS] Regular maps '>'
+[PASS] Regular maps '@'
+[PASS] Regular maps '['
+[PASS] Regular maps '\\'
+[PASS] Regular maps ']'
+[PASS] Regular maps '^'
+[PASS] Regular maps '{'
+[PASS] Regular maps '|'
+[PASS] Regular maps '}'
+[PASS] Regular maps '~'
+[PASS] Regular maps '¢'
+[PASS] Regular maps '£'
+[PASS] Regular maps '¤'
+[PASS] Regular maps '¥'
+[PASS] Regular maps '§'
+[PASS] Regular maps '©'
+[PASS] Regular maps '¬'
+[PASS] Regular maps '®'
+[PASS] Regular maps '°'
+[PASS] Regular maps '±'
+[PASS] Regular maps '²'
+[PASS] Regular maps '³'
+[PASS] Regular maps 'µ'
+[PASS] Regular maps '¶'
+[PASS] Regular maps '¹'
+[PASS] Regular maps '¼'
+[PASS] Regular maps '½'
+[PASS] Regular maps '¾'
+[PASS] Regular maps 'À'
+[PASS] Regular maps 'Á'
+[PASS] Regular maps 'Â'
+[PASS] Regular maps 'Ã'
+[PASS] Regular maps 'Ä'
+[PASS] Regular maps 'Å'
+[PASS] Regular maps 'Æ'
+[PASS] Regular maps 'Ç'
+[PASS] Regular maps 'È'
+[PASS] Regular maps 'É'
+[PASS] Regular maps 'Ê'
+[PASS] Regular maps 'Ë'
+[PASS] Regular maps 'Ì'
+[PASS] Regular maps 'Í'
+[PASS] Regular maps 'Î'
+[PASS] Regular maps 'Ï'
+[PASS] Regular maps 'Ñ'
+[PASS] Regular maps 'Ò'
+[PASS] Regular maps 'Ó'
+[PASS] Regular maps 'Ô'
+[PASS] Regular maps 'Õ'
+[PASS] Regular maps 'Ö'
+[PASS] Regular maps '×'
+[PASS] Regular maps 'Ø'
+[PASS] Regular maps 'Ù'
+[PASS] Regular maps 'Ú'
+[PASS] Regular maps 'Û'
+[PASS] Regular maps 'Ü'
+[PASS] Regular maps 'Ý'
+[PASS] Regular maps 'à'
+[PASS] Regular maps 'á'
+[PASS] Regular maps 'â'
+[PASS] Regular maps 'ã'
+[PASS] Regular maps 'ä'
+[PASS] Regular maps 'å'
+[PASS] Regular maps 'æ'
+[PASS] Regular maps 'ç'
+[PASS] Regular maps 'è'
+[PASS] Regular maps 'é'
+[PASS] Regular maps 'ê'
+[PASS] Regular maps 'ë'
+[PASS] Regular maps 'ì'
+[PASS] Regular maps 'í'
+[PASS] Regular maps 'î'
+[PASS] Regular maps 'ï'
+[PASS] Regular maps 'ñ'
+[PASS] Regular maps 'ò'
+[PASS] Regular maps 'ó'
+[PASS] Regular maps 'ô'
+[PASS] Regular maps 'õ'
+[PASS] Regular maps 'ö'
+[PASS] Regular maps 'ø'
+[PASS] Regular maps 'ù'
+[PASS] Regular maps 'ú'
+[PASS] Regular maps 'û'
+[PASS] Regular maps 'ü'
+[PASS] Regular maps 'ý'
+[PASS] Regular maps 'ÿ'
+[PASS] Regular maps '€'
+[PASS] Regular maps '₹'
+[PASS] Regular WOFF2 glyph order matches TTF
+[PASS] Regular WOFF2 coverage matches TTF
+[PASS] Medium glyph order matches Regular
+[PASS] Medium coverage matches Regular
+[PASS] Medium advance width matches Regular for .notdef
+[PASS] Medium advance width matches Regular for .null
+[PASS] Medium advance width matches Regular for nonmarkingreturn
+[PASS] Medium advance width matches Regular for space
+[PASS] Medium advance width matches Regular for exclam
+[PASS] Medium advance width matches Regular for quotedbl
+[PASS] Medium advance width matches Regular for numbersign
+[PASS] Medium advance width matches Regular for dollar
+[PASS] Medium advance width matches Regular for percent
+[PASS] Medium advance width matches Regular for ampersand
+[PASS] Medium advance width matches Regular for quotesingle
+[PASS] Medium advance width matches Regular for parenleft
+[PASS] Medium advance width matches Regular for parenright
+[PASS] Medium advance width matches Regular for asterisk
+[PASS] Medium advance width matches Regular for plus
+[PASS] Medium advance width matches Regular for comma
+[PASS] Medium advance width matches Regular for hyphen
+[PASS] Medium advance width matches Regular for period
+[PASS] Medium advance width matches Regular for slash
+[PASS] Medium advance width matches Regular for zero
+[PASS] Medium advance width matches Regular for one
+[PASS] Medium advance width matches Regular for two
+[PASS] Medium advance width matches Regular for three
+[PASS] Medium advance width matches Regular for four
+[PASS] Medium advance width matches Regular for five
+[PASS] Medium advance width matches Regular for six
+[PASS] Medium advance width matches Regular for seven
+[PASS] Medium advance width matches Regular for eight
+[PASS] Medium advance width matches Regular for nine
+[PASS] Medium advance width matches Regular for colon
+[PASS] Medium advance width matches Regular for semicolon
+[PASS] Medium advance width matches Regular for less
+[PASS] Medium advance width matches Regular for equal
+[PASS] Medium advance width matches Regular for greater
+[PASS] Medium advance width matches Regular for question
+[PASS] Medium advance width matches Regular for at
+[PASS] Medium advance width matches Regular for A
+[PASS] Medium advance width matches Regular for B
+[PASS] Medium advance width matches Regular for C
+[PASS] Medium advance width matches Regular for D
+[PASS] Medium advance width matches Regular for E
+[PASS] Medium advance width matches Regular for F
+[PASS] Medium advance width matches Regular for G
+[PASS] Medium advance width matches Regular for H
+[PASS] Medium advance width matches Regular for I
+[PASS] Medium advance width matches Regular for J
+[PASS] Medium advance width matches Regular for K
+[PASS] Medium advance width matches Regular for L
+[PASS] Medium advance width matches Regular for M
+[PASS] Medium advance width matches Regular for N
+[PASS] Medium advance width matches Regular for O
+[PASS] Medium advance width matches Regular for P
+[PASS] Medium advance width matches Regular for Q
+[PASS] Medium advance width matches Regular for R
+[PASS] Medium advance width matches Regular for S
+[PASS] Medium advance width matches Regular for T
+[PASS] Medium advance width matches Regular for U
+[PASS] Medium advance width matches Regular for V
+[PASS] Medium advance width matches Regular for W
+[PASS] Medium advance width matches Regular for X
+[PASS] Medium advance width matches Regular for Y
+[PASS] Medium advance width matches Regular for Z
+[PASS] Medium advance width matches Regular for bracketleft
+[PASS] Medium advance width matches Regular for backslash
+[PASS] Medium advance width matches Regular for bracketright
+[PASS] Medium advance width matches Regular for asciicircum
+[PASS] Medium advance width matches Regular for underscore
+[PASS] Medium advance width matches Regular for a
+[PASS] Medium advance width matches Regular for b
+[PASS] Medium advance width matches Regular for c
+[PASS] Medium advance width matches Regular for d
+[PASS] Medium advance width matches Regular for e
+[PASS] Medium advance width matches Regular for f
+[PASS] Medium advance width matches Regular for g
+[PASS] Medium advance width matches Regular for h
+[PASS] Medium advance width matches Regular for i
+[PASS] Medium advance width matches Regular for j
+[PASS] Medium advance width matches Regular for k
+[PASS] Medium advance width matches Regular for l
+[PASS] Medium advance width matches Regular for m
+[PASS] Medium advance width matches Regular for n
+[PASS] Medium advance width matches Regular for o
+[PASS] Medium advance width matches Regular for p
+[PASS] Medium advance width matches Regular for q
+[PASS] Medium advance width matches Regular for r
+[PASS] Medium advance width matches Regular for s
+[PASS] Medium advance width matches Regular for t
+[PASS] Medium advance width matches Regular for u
+[PASS] Medium advance width matches Regular for v
+[PASS] Medium advance width matches Regular for w
+[PASS] Medium advance width matches Regular for x
+[PASS] Medium advance width matches Regular for y
+[PASS] Medium advance width matches Regular for z
+[PASS] Medium advance width matches Regular for braceleft
+[PASS] Medium advance width matches Regular for bar
+[PASS] Medium advance width matches Regular for braceright
+[PASS] Medium advance width matches Regular for asciitilde
+[PASS] Medium advance width matches Regular for uni00A0
+[PASS] Medium advance width matches Regular for exclamdown
+[PASS] Medium advance width matches Regular for cent
+[PASS] Medium advance width matches Regular for sterling
+[PASS] Medium advance width matches Regular for currency
+[PASS] Medium advance width matches Regular for yen
+[PASS] Medium advance width matches Regular for section
+[PASS] Medium advance width matches Regular for copyright
+[PASS] Medium advance width matches Regular for ordfeminine
+[PASS] Medium advance width matches Regular for notsign
+[PASS] Medium advance width matches Regular for registered
+[PASS] Medium advance width matches Regular for degree
+[PASS] Medium advance width matches Regular for plusminus
+[PASS] Medium advance width matches Regular for twosuperior
+[PASS] Medium advance width matches Regular for threesuperior
+[PASS] Medium advance width matches Regular for mu
+[PASS] Medium advance width matches Regular for paragraph
+[PASS] Medium advance width matches Regular for periodcentered
+[PASS] Medium advance width matches Regular for onesuperior
+[PASS] Medium advance width matches Regular for ordmasculine
+[PASS] Medium advance width matches Regular for onequarter
+[PASS] Medium advance width matches Regular for onehalf
+[PASS] Medium advance width matches Regular for threequarters
+[PASS] Medium advance width matches Regular for questiondown
+[PASS] Medium advance width matches Regular for Agrave
+[PASS] Medium advance width matches Regular for Aacute
+[PASS] Medium advance width matches Regular for Acircumflex
+[PASS] Medium advance width matches Regular for Atilde
+[PASS] Medium advance width matches Regular for Adieresis
+[PASS] Medium advance width matches Regular for Aring
+[PASS] Medium advance width matches Regular for AE
+[PASS] Medium advance width matches Regular for Ccedilla
+[PASS] Medium advance width matches Regular for Egrave
+[PASS] Medium advance width matches Regular for Eacute
+[PASS] Medium advance width matches Regular for Ecircumflex
+[PASS] Medium advance width matches Regular for Edieresis
+[PASS] Medium advance width matches Regular for Igrave
+[PASS] Medium advance width matches Regular for Iacute
+[PASS] Medium advance width matches Regular for Icircumflex
+[PASS] Medium advance width matches Regular for Idieresis
+[PASS] Medium advance width matches Regular for Ntilde
+[PASS] Medium advance width matches Regular for Ograve
+[PASS] Medium advance width matches Regular for Oacute
+[PASS] Medium advance width matches Regular for Ocircumflex
+[PASS] Medium advance width matches Regular for Otilde
+[PASS] Medium advance width matches Regular for Odieresis
+[PASS] Medium advance width matches Regular for multiply
+[PASS] Medium advance width matches Regular for Oslash
+[PASS] Medium advance width matches Regular for Ugrave
+[PASS] Medium advance width matches Regular for Uacute
+[PASS] Medium advance width matches Regular for Ucircumflex
+[PASS] Medium advance width matches Regular for Udieresis
+[PASS] Medium advance width matches Regular for Yacute
+[PASS] Medium advance width matches Regular for agrave
+[PASS] Medium advance width matches Regular for aacute
+[PASS] Medium advance width matches Regular for acircumflex
+[PASS] Medium advance width matches Regular for atilde
+[PASS] Medium advance width matches Regular for adieresis
+[PASS] Medium advance width matches Regular for aring
+[PASS] Medium advance width matches Regular for ae
+[PASS] Medium advance width matches Regular for ccedilla
+[PASS] Medium advance width matches Regular for egrave
+[PASS] Medium advance width matches Regular for eacute
+[PASS] Medium advance width matches Regular for ecircumflex
+[PASS] Medium advance width matches Regular for edieresis
+[PASS] Medium advance width matches Regular for igrave
+[PASS] Medium advance width matches Regular for iacute
+[PASS] Medium advance width matches Regular for icircumflex
+[PASS] Medium advance width matches Regular for idieresis
+[PASS] Medium advance width matches Regular for ntilde
+[PASS] Medium advance width matches Regular for ograve
+[PASS] Medium advance width matches Regular for oacute
+[PASS] Medium advance width matches Regular for ocircumflex
+[PASS] Medium advance width matches Regular for otilde
+[PASS] Medium advance width matches Regular for odieresis
+[PASS] Medium advance width matches Regular for divide
+[PASS] Medium advance width matches Regular for oslash
+[PASS] Medium advance width matches Regular for ugrave
+[PASS] Medium advance width matches Regular for uacute
+[PASS] Medium advance width matches Regular for ucircumflex
+[PASS] Medium advance width matches Regular for udieresis
+[PASS] Medium advance width matches Regular for yacute
+[PASS] Medium advance width matches Regular for ydieresis
+[PASS] Medium advance width matches Regular for dotlessi
+[PASS] Medium advance width matches Regular for endash
+[PASS] Medium advance width matches Regular for emdash
+[PASS] Medium advance width matches Regular for quoteleft
+[PASS] Medium advance width matches Regular for quoteright
+[PASS] Medium advance width matches Regular for quotesinglbase
+[PASS] Medium advance width matches Regular for quotedblleft
+[PASS] Medium advance width matches Regular for quotedblright
+[PASS] Medium advance width matches Regular for quotedblbase
+[PASS] Medium advance width matches Regular for bullet
+[PASS] Medium advance width matches Regular for ellipsis
+[PASS] Medium advance width matches Regular for Euro
+[PASS] Medium advance width matches Regular for IndianRupee
+[PASS] Medium advance width matches Regular for trademark
+[PASS] Medium advance width matches Regular for minus
+[PASS] Medium advance width matches Regular for uni25CC
+[PASS] Medium advance width matches Regular for idotaccent
+[PASS] Medium advance width matches Regular for periodcentered.loclCAT
+[PASS] Medium advance width matches Regular for periodcentered.loclCAT.case
+[PASS] Medium advance width matches Regular for grave.cap
+[PASS] Medium advance width matches Regular for acute.cap
+[PASS] Medium advance width matches Regular for circumflex.cap
+[PASS] Medium advance width matches Regular for tilde.cap
+[PASS] Medium advance width matches Regular for dieresis.cap
+[PASS] Medium advance width matches Regular for ring.cap
+[PASS] Medium advance width matches Regular for cedilla.cap
+[PASS] Medium U+0021 has outlines
+[PASS] Medium U+0022 has outlines
+[PASS] Medium U+0023 has outlines
+[PASS] Medium U+0024 has outlines
+[PASS] Medium U+0025 has outlines
+[PASS] Medium U+0026 has outlines
+[PASS] Medium U+0027 has outlines
+[PASS] Medium U+0028 has outlines
+[PASS] Medium U+0029 has outlines
+[PASS] Medium U+002A has outlines
+[PASS] Medium U+002B has outlines
+[PASS] Medium U+002C has outlines
+[PASS] Medium U+002D has outlines
+[PASS] Medium U+002E has outlines
+[PASS] Medium U+002F has outlines
+[PASS] Medium U+0030 has outlines
+[PASS] Medium U+0031 has outlines
+[PASS] Medium U+0032 has outlines
+[PASS] Medium U+0033 has outlines
+[PASS] Medium U+0034 has outlines
+[PASS] Medium U+0035 has outlines
+[PASS] Medium U+0036 has outlines
+[PASS] Medium U+0037 has outlines
+[PASS] Medium U+0038 has outlines
+[PASS] Medium U+0039 has outlines
+[PASS] Medium U+003A has outlines
+[PASS] Medium U+003B has outlines
+[PASS] Medium U+003C has outlines
+[PASS] Medium U+003D has outlines
+[PASS] Medium U+003E has outlines
+[PASS] Medium U+003F has outlines
+[PASS] Medium U+0040 has outlines
+[PASS] Medium U+0041 has outlines
+[PASS] Medium U+0042 has outlines
+[PASS] Medium U+0043 has outlines
+[PASS] Medium U+0044 has outlines
+[PASS] Medium U+0045 has outlines
+[PASS] Medium U+0046 has outlines
+[PASS] Medium U+0047 has outlines
+[PASS] Medium U+0048 has outlines
+[PASS] Medium U+0049 has outlines
+[PASS] Medium U+004A has outlines
+[PASS] Medium U+004B has outlines
+[PASS] Medium U+004C has outlines
+[PASS] Medium U+004D has outlines
+[PASS] Medium U+004E has outlines
+[PASS] Medium U+004F has outlines
+[PASS] Medium U+0050 has outlines
+[PASS] Medium U+0051 has outlines
+[PASS] Medium U+0052 has outlines
+[PASS] Medium U+0053 has outlines
+[PASS] Medium U+0054 has outlines
+[PASS] Medium U+0055 has outlines
+[PASS] Medium U+0056 has outlines
+[PASS] Medium U+0057 has outlines
+[PASS] Medium U+0058 has outlines
+[PASS] Medium U+0059 has outlines
+[PASS] Medium U+005A has outlines
+[PASS] Medium U+005B has outlines
+[PASS] Medium U+005C has outlines
+[PASS] Medium U+005D has outlines
+[PASS] Medium U+005E has outlines
+[PASS] Medium U+005F has outlines
+[PASS] Medium U+0061 has outlines
+[PASS] Medium U+0062 has outlines
+[PASS] Medium U+0063 has outlines
+[PASS] Medium U+0064 has outlines
+[PASS] Medium U+0065 has outlines
+[PASS] Medium U+0066 has outlines
+[PASS] Medium U+0067 has outlines
+[PASS] Medium U+0068 has outlines
+[PASS] Medium U+0069 has outlines
+[PASS] Medium U+006A has outlines
+[PASS] Medium U+006B has outlines
+[PASS] Medium U+006C has outlines
+[PASS] Medium U+006D has outlines
+[PASS] Medium U+006E has outlines
+[PASS] Medium U+006F has outlines
+[PASS] Medium U+0070 has outlines
+[PASS] Medium U+0071 has outlines
+[PASS] Medium U+0072 has outlines
+[PASS] Medium U+0073 has outlines
+[PASS] Medium U+0074 has outlines
+[PASS] Medium U+0075 has outlines
+[PASS] Medium U+0076 has outlines
+[PASS] Medium U+0077 has outlines
+[PASS] Medium U+0078 has outlines
+[PASS] Medium U+0079 has outlines
+[PASS] Medium U+007A has outlines
+[PASS] Medium U+007B has outlines
+[PASS] Medium U+007C has outlines
+[PASS] Medium U+007D has outlines
+[PASS] Medium U+007E has outlines
+[PASS] Medium U+00A1 has outlines
+[PASS] Medium U+00A2 has outlines
+[PASS] Medium U+00A3 has outlines
+[PASS] Medium U+00A4 has outlines
+[PASS] Medium U+00A5 has outlines
+[PASS] Medium U+00A7 has outlines
+[PASS] Medium U+00A9 has outlines
+[PASS] Medium U+00AA has outlines
+[PASS] Medium U+00AC has outlines
+[PASS] Medium U+00AE has outlines
+[PASS] Medium U+00B0 has outlines
+[PASS] Medium U+00B1 has outlines
+[PASS] Medium U+00B2 has outlines
+[PASS] Medium U+00B3 has outlines
+[PASS] Medium U+00B5 has outlines
+[PASS] Medium U+00B6 has outlines
+[PASS] Medium U+00B7 has outlines
+[PASS] Medium U+00B9 has outlines
+[PASS] Medium U+00BA has outlines
+[PASS] Medium U+00BC has outlines
+[PASS] Medium U+00BD has outlines
+[PASS] Medium U+00BE has outlines
+[PASS] Medium U+00BF has outlines
+[PASS] Medium U+00C0 has outlines
+[PASS] Medium U+00C1 has outlines
+[PASS] Medium U+00C2 has outlines
+[PASS] Medium U+00C3 has outlines
+[PASS] Medium U+00C4 has outlines
+[PASS] Medium U+00C5 has outlines
+[PASS] Medium U+00C6 has outlines
+[PASS] Medium U+00C7 has outlines
+[PASS] Medium U+00C8 has outlines
+[PASS] Medium U+00C9 has outlines
+[PASS] Medium U+00CA has outlines
+[PASS] Medium U+00CB has outlines
+[PASS] Medium U+00CC has outlines
+[PASS] Medium U+00CD has outlines
+[PASS] Medium U+00CE has outlines
+[PASS] Medium U+00CF has outlines
+[PASS] Medium U+00D1 has outlines
+[PASS] Medium U+00D2 has outlines
+[PASS] Medium U+00D3 has outlines
+[PASS] Medium U+00D4 has outlines
+[PASS] Medium U+00D5 has outlines
+[PASS] Medium U+00D6 has outlines
+[PASS] Medium U+00D7 has outlines
+[PASS] Medium U+00D8 has outlines
+[PASS] Medium U+00D9 has outlines
+[PASS] Medium U+00DA has outlines
+[PASS] Medium U+00DB has outlines
+[PASS] Medium U+00DC has outlines
+[PASS] Medium U+00DD has outlines
+[PASS] Medium U+00E0 has outlines
+[PASS] Medium U+00E1 has outlines
+[PASS] Medium U+00E2 has outlines
+[PASS] Medium U+00E3 has outlines
+[PASS] Medium U+00E4 has outlines
+[PASS] Medium U+00E5 has outlines
+[PASS] Medium U+00E6 has outlines
+[PASS] Medium U+00E7 has outlines
+[PASS] Medium U+00E8 has outlines
+[PASS] Medium U+00E9 has outlines
+[PASS] Medium U+00EA has outlines
+[PASS] Medium U+00EB has outlines
+[PASS] Medium U+00EC has outlines
+[PASS] Medium U+00ED has outlines
+[PASS] Medium U+00EE has outlines
+[PASS] Medium U+00EF has outlines
+[PASS] Medium U+00F1 has outlines
+[PASS] Medium U+00F2 has outlines
+[PASS] Medium U+00F3 has outlines
+[PASS] Medium U+00F4 has outlines
+[PASS] Medium U+00F5 has outlines
+[PASS] Medium U+00F6 has outlines
+[PASS] Medium U+00F7 has outlines
+[PASS] Medium U+00F8 has outlines
+[PASS] Medium U+00F9 has outlines
+[PASS] Medium U+00FA has outlines
+[PASS] Medium U+00FB has outlines
+[PASS] Medium U+00FC has outlines
+[PASS] Medium U+00FD has outlines
+[PASS] Medium U+00FF has outlines
+[PASS] Medium U+0131 has outlines
+[PASS] Medium U+2013 has outlines
+[PASS] Medium U+2014 has outlines
+[PASS] Medium U+2018 has outlines
+[PASS] Medium U+2019 has outlines
+[PASS] Medium U+201A has outlines
+[PASS] Medium U+201C has outlines
+[PASS] Medium U+201D has outlines
+[PASS] Medium U+201E has outlines
+[PASS] Medium U+2022 has outlines
+[PASS] Medium U+2026 has outlines
+[PASS] Medium U+20AC has outlines
+[PASS] Medium U+20B9 has outlines
+[PASS] Medium U+2122 has outlines
+[PASS] Medium U+2212 has outlines
+[PASS] Medium U+25CC has outlines
+[PASS] Medium maps '#'
+[PASS] Medium maps '$'
+[PASS] Medium maps '%'
+[PASS] Medium maps '&'
+[PASS] Medium maps '('
+[PASS] Medium maps ')'
+[PASS] Medium maps '*'
+[PASS] Medium maps '+'
+[PASS] Medium maps '/'
+[PASS] Medium maps '<'
+[PASS] Medium maps '>'
+[PASS] Medium maps '@'
+[PASS] Medium maps '['
+[PASS] Medium maps '\\'
+[PASS] Medium maps ']'
+[PASS] Medium maps '^'
+[PASS] Medium maps '{'
+[PASS] Medium maps '|'
+[PASS] Medium maps '}'
+[PASS] Medium maps '~'
+[PASS] Medium maps '¢'
+[PASS] Medium maps '£'
+[PASS] Medium maps '¤'
+[PASS] Medium maps '¥'
+[PASS] Medium maps '§'
+[PASS] Medium maps '©'
+[PASS] Medium maps '¬'
+[PASS] Medium maps '®'
+[PASS] Medium maps '°'
+[PASS] Medium maps '±'
+[PASS] Medium maps '²'
+[PASS] Medium maps '³'
+[PASS] Medium maps 'µ'
+[PASS] Medium maps '¶'
+[PASS] Medium maps '¹'
+[PASS] Medium maps '¼'
+[PASS] Medium maps '½'
+[PASS] Medium maps '¾'
+[PASS] Medium maps 'À'
+[PASS] Medium maps 'Á'
+[PASS] Medium maps 'Â'
+[PASS] Medium maps 'Ã'
+[PASS] Medium maps 'Ä'
+[PASS] Medium maps 'Å'
+[PASS] Medium maps 'Æ'
+[PASS] Medium maps 'Ç'
+[PASS] Medium maps 'È'
+[PASS] Medium maps 'É'
+[PASS] Medium maps 'Ê'
+[PASS] Medium maps 'Ë'
+[PASS] Medium maps 'Ì'
+[PASS] Medium maps 'Í'
+[PASS] Medium maps 'Î'
+[PASS] Medium maps 'Ï'
+[PASS] Medium maps 'Ñ'
+[PASS] Medium maps 'Ò'
+[PASS] Medium maps 'Ó'
+[PASS] Medium maps 'Ô'
+[PASS] Medium maps 'Õ'
+[PASS] Medium maps 'Ö'
+[PASS] Medium maps '×'
+[PASS] Medium maps 'Ø'
+[PASS] Medium maps 'Ù'
+[PASS] Medium maps 'Ú'
+[PASS] Medium maps 'Û'
+[PASS] Medium maps 'Ü'
+[PASS] Medium maps 'Ý'
+[PASS] Medium maps 'à'
+[PASS] Medium maps 'á'
+[PASS] Medium maps 'â'
+[PASS] Medium maps 'ã'
+[PASS] Medium maps 'ä'
+[PASS] Medium maps 'å'
+[PASS] Medium maps 'æ'
+[PASS] Medium maps 'ç'
+[PASS] Medium maps 'è'
+[PASS] Medium maps 'é'
+[PASS] Medium maps 'ê'
+[PASS] Medium maps 'ë'
+[PASS] Medium maps 'ì'
+[PASS] Medium maps 'í'
+[PASS] Medium maps 'î'
+[PASS] Medium maps 'ï'
+[PASS] Medium maps 'ñ'
+[PASS] Medium maps 'ò'
+[PASS] Medium maps 'ó'
+[PASS] Medium maps 'ô'
+[PASS] Medium maps 'õ'
+[PASS] Medium maps 'ö'
+[PASS] Medium maps 'ø'
+[PASS] Medium maps 'ù'
+[PASS] Medium maps 'ú'
+[PASS] Medium maps 'û'
+[PASS] Medium maps 'ü'
+[PASS] Medium maps 'ý'
+[PASS] Medium maps 'ÿ'
+[PASS] Medium maps '€'
+[PASS] Medium maps '₹'
+[PASS] Medium WOFF2 glyph order matches TTF
+[PASS] Medium WOFF2 coverage matches TTF
+[PASS] Semibold glyph order matches Regular
+[PASS] Semibold coverage matches Regular
+[PASS] Semibold advance width matches Regular for .notdef
+[PASS] Semibold advance width matches Regular for .null
+[PASS] Semibold advance width matches Regular for nonmarkingreturn
+[PASS] Semibold advance width matches Regular for space
+[PASS] Semibold advance width matches Regular for exclam
+[PASS] Semibold advance width matches Regular for quotedbl
+[PASS] Semibold advance width matches Regular for numbersign
+[PASS] Semibold advance width matches Regular for dollar
+[PASS] Semibold advance width matches Regular for percent
+[PASS] Semibold advance width matches Regular for ampersand
+[PASS] Semibold advance width matches Regular for quotesingle
+[PASS] Semibold advance width matches Regular for parenleft
+[PASS] Semibold advance width matches Regular for parenright
+[PASS] Semibold advance width matches Regular for asterisk
+[PASS] Semibold advance width matches Regular for plus
+[PASS] Semibold advance width matches Regular for comma
+[PASS] Semibold advance width matches Regular for hyphen
+[PASS] Semibold advance width matches Regular for period
+[PASS] Semibold advance width matches Regular for slash
+[PASS] Semibold advance width matches Regular for zero
+[PASS] Semibold advance width matches Regular for one
+[PASS] Semibold advance width matches Regular for two
+[PASS] Semibold advance width matches Regular for three
+[PASS] Semibold advance width matches Regular for four
+[PASS] Semibold advance width matches Regular for five
+[PASS] Semibold advance width matches Regular for six
+[PASS] Semibold advance width matches Regular for seven
+[PASS] Semibold advance width matches Regular for eight
+[PASS] Semibold advance width matches Regular for nine
+[PASS] Semibold advance width matches Regular for colon
+[PASS] Semibold advance width matches Regular for semicolon
+[PASS] Semibold advance width matches Regular for less
+[PASS] Semibold advance width matches Regular for equal
+[PASS] Semibold advance width matches Regular for greater
+[PASS] Semibold advance width matches Regular for question
+[PASS] Semibold advance width matches Regular for at
+[PASS] Semibold advance width matches Regular for A
+[PASS] Semibold advance width matches Regular for B
+[PASS] Semibold advance width matches Regular for C
+[PASS] Semibold advance width matches Regular for D
+[PASS] Semibold advance width matches Regular for E
+[PASS] Semibold advance width matches Regular for F
+[PASS] Semibold advance width matches Regular for G
+[PASS] Semibold advance width matches Regular for H
+[PASS] Semibold advance width matches Regular for I
+[PASS] Semibold advance width matches Regular for J
+[PASS] Semibold advance width matches Regular for K
+[PASS] Semibold advance width matches Regular for L
+[PASS] Semibold advance width matches Regular for M
+[PASS] Semibold advance width matches Regular for N
+[PASS] Semibold advance width matches Regular for O
+[PASS] Semibold advance width matches Regular for P
+[PASS] Semibold advance width matches Regular for Q
+[PASS] Semibold advance width matches Regular for R
+[PASS] Semibold advance width matches Regular for S
+[PASS] Semibold advance width matches Regular for T
+[PASS] Semibold advance width matches Regular for U
+[PASS] Semibold advance width matches Regular for V
+[PASS] Semibold advance width matches Regular for W
+[PASS] Semibold advance width matches Regular for X
+[PASS] Semibold advance width matches Regular for Y
+[PASS] Semibold advance width matches Regular for Z
+[PASS] Semibold advance width matches Regular for bracketleft
+[PASS] Semibold advance width matches Regular for backslash
+[PASS] Semibold advance width matches Regular for bracketright
+[PASS] Semibold advance width matches Regular for asciicircum
+[PASS] Semibold advance width matches Regular for underscore
+[PASS] Semibold advance width matches Regular for a
+[PASS] Semibold advance width matches Regular for b
+[PASS] Semibold advance width matches Regular for c
+[PASS] Semibold advance width matches Regular for d
+[PASS] Semibold advance width matches Regular for e
+[PASS] Semibold advance width matches Regular for f
+[PASS] Semibold advance width matches Regular for g
+[PASS] Semibold advance width matches Regular for h
+[PASS] Semibold advance width matches Regular for i
+[PASS] Semibold advance width matches Regular for j
+[PASS] Semibold advance width matches Regular for k
+[PASS] Semibold advance width matches Regular for l
+[PASS] Semibold advance width matches Regular for m
+[PASS] Semibold advance width matches Regular for n
+[PASS] Semibold advance width matches Regular for o
+[PASS] Semibold advance width matches Regular for p
+[PASS] Semibold advance width matches Regular for q
+[PASS] Semibold advance width matches Regular for r
+[PASS] Semibold advance width matches Regular for s
+[PASS] Semibold advance width matches Regular for t
+[PASS] Semibold advance width matches Regular for u
+[PASS] Semibold advance width matches Regular for v
+[PASS] Semibold advance width matches Regular for w
+[PASS] Semibold advance width matches Regular for x
+[PASS] Semibold advance width matches Regular for y
+[PASS] Semibold advance width matches Regular for z
+[PASS] Semibold advance width matches Regular for braceleft
+[PASS] Semibold advance width matches Regular for bar
+[PASS] Semibold advance width matches Regular for braceright
+[PASS] Semibold advance width matches Regular for asciitilde
+[PASS] Semibold advance width matches Regular for uni00A0
+[PASS] Semibold advance width matches Regular for exclamdown
+[PASS] Semibold advance width matches Regular for cent
+[PASS] Semibold advance width matches Regular for sterling
+[PASS] Semibold advance width matches Regular for currency
+[PASS] Semibold advance width matches Regular for yen
+[PASS] Semibold advance width matches Regular for section
+[PASS] Semibold advance width matches Regular for copyright
+[PASS] Semibold advance width matches Regular for ordfeminine
+[PASS] Semibold advance width matches Regular for notsign
+[PASS] Semibold advance width matches Regular for registered
+[PASS] Semibold advance width matches Regular for degree
+[PASS] Semibold advance width matches Regular for plusminus
+[PASS] Semibold advance width matches Regular for twosuperior
+[PASS] Semibold advance width matches Regular for threesuperior
+[PASS] Semibold advance width matches Regular for mu
+[PASS] Semibold advance width matches Regular for paragraph
+[PASS] Semibold advance width matches Regular for periodcentered
+[PASS] Semibold advance width matches Regular for onesuperior
+[PASS] Semibold advance width matches Regular for ordmasculine
+[PASS] Semibold advance width matches Regular for onequarter
+[PASS] Semibold advance width matches Regular for onehalf
+[PASS] Semibold advance width matches Regular for threequarters
+[PASS] Semibold advance width matches Regular for questiondown
+[PASS] Semibold advance width matches Regular for Agrave
+[PASS] Semibold advance width matches Regular for Aacute
+[PASS] Semibold advance width matches Regular for Acircumflex
+[PASS] Semibold advance width matches Regular for Atilde
+[PASS] Semibold advance width matches Regular for Adieresis
+[PASS] Semibold advance width matches Regular for Aring
+[PASS] Semibold advance width matches Regular for AE
+[PASS] Semibold advance width matches Regular for Ccedilla
+[PASS] Semibold advance width matches Regular for Egrave
+[PASS] Semibold advance width matches Regular for Eacute
+[PASS] Semibold advance width matches Regular for Ecircumflex
+[PASS] Semibold advance width matches Regular for Edieresis
+[PASS] Semibold advance width matches Regular for Igrave
+[PASS] Semibold advance width matches Regular for Iacute
+[PASS] Semibold advance width matches Regular for Icircumflex
+[PASS] Semibold advance width matches Regular for Idieresis
+[PASS] Semibold advance width matches Regular for Ntilde
+[PASS] Semibold advance width matches Regular for Ograve
+[PASS] Semibold advance width matches Regular for Oacute
+[PASS] Semibold advance width matches Regular for Ocircumflex
+[PASS] Semibold advance width matches Regular for Otilde
+[PASS] Semibold advance width matches Regular for Odieresis
+[PASS] Semibold advance width matches Regular for multiply
+[PASS] Semibold advance width matches Regular for Oslash
+[PASS] Semibold advance width matches Regular for Ugrave
+[PASS] Semibold advance width matches Regular for Uacute
+[PASS] Semibold advance width matches Regular for Ucircumflex
+[PASS] Semibold advance width matches Regular for Udieresis
+[PASS] Semibold advance width matches Regular for Yacute
+[PASS] Semibold advance width matches Regular for agrave
+[PASS] Semibold advance width matches Regular for aacute
+[PASS] Semibold advance width matches Regular for acircumflex
+[PASS] Semibold advance width matches Regular for atilde
+[PASS] Semibold advance width matches Regular for adieresis
+[PASS] Semibold advance width matches Regular for aring
+[PASS] Semibold advance width matches Regular for ae
+[PASS] Semibold advance width matches Regular for ccedilla
+[PASS] Semibold advance width matches Regular for egrave
+[PASS] Semibold advance width matches Regular for eacute
+[PASS] Semibold advance width matches Regular for ecircumflex
+[PASS] Semibold advance width matches Regular for edieresis
+[PASS] Semibold advance width matches Regular for igrave
+[PASS] Semibold advance width matches Regular for iacute
+[PASS] Semibold advance width matches Regular for icircumflex
+[PASS] Semibold advance width matches Regular for idieresis
+[PASS] Semibold advance width matches Regular for ntilde
+[PASS] Semibold advance width matches Regular for ograve
+[PASS] Semibold advance width matches Regular for oacute
+[PASS] Semibold advance width matches Regular for ocircumflex
+[PASS] Semibold advance width matches Regular for otilde
+[PASS] Semibold advance width matches Regular for odieresis
+[PASS] Semibold advance width matches Regular for divide
+[PASS] Semibold advance width matches Regular for oslash
+[PASS] Semibold advance width matches Regular for ugrave
+[PASS] Semibold advance width matches Regular for uacute
+[PASS] Semibold advance width matches Regular for ucircumflex
+[PASS] Semibold advance width matches Regular for udieresis
+[PASS] Semibold advance width matches Regular for yacute
+[PASS] Semibold advance width matches Regular for ydieresis
+[PASS] Semibold advance width matches Regular for dotlessi
+[PASS] Semibold advance width matches Regular for endash
+[PASS] Semibold advance width matches Regular for emdash
+[PASS] Semibold advance width matches Regular for quoteleft
+[PASS] Semibold advance width matches Regular for quoteright
+[PASS] Semibold advance width matches Regular for quotesinglbase
+[PASS] Semibold advance width matches Regular for quotedblleft
+[PASS] Semibold advance width matches Regular for quotedblright
+[PASS] Semibold advance width matches Regular for quotedblbase
+[PASS] Semibold advance width matches Regular for bullet
+[PASS] Semibold advance width matches Regular for ellipsis
+[PASS] Semibold advance width matches Regular for Euro
+[PASS] Semibold advance width matches Regular for IndianRupee
+[PASS] Semibold advance width matches Regular for trademark
+[PASS] Semibold advance width matches Regular for minus
+[PASS] Semibold advance width matches Regular for uni25CC
+[PASS] Semibold advance width matches Regular for idotaccent
+[PASS] Semibold advance width matches Regular for periodcentered.loclCAT
+[PASS] Semibold advance width matches Regular for periodcentered.loclCAT.case
+[PASS] Semibold advance width matches Regular for grave.cap
+[PASS] Semibold advance width matches Regular for acute.cap
+[PASS] Semibold advance width matches Regular for circumflex.cap
+[PASS] Semibold advance width matches Regular for tilde.cap
+[PASS] Semibold advance width matches Regular for dieresis.cap
+[PASS] Semibold advance width matches Regular for ring.cap
+[PASS] Semibold advance width matches Regular for cedilla.cap
+[PASS] Semibold U+0021 has outlines
+[PASS] Semibold U+0022 has outlines
+[PASS] Semibold U+0023 has outlines
+[PASS] Semibold U+0024 has outlines
+[PASS] Semibold U+0025 has outlines
+[PASS] Semibold U+0026 has outlines
+[PASS] Semibold U+0027 has outlines
+[PASS] Semibold U+0028 has outlines
+[PASS] Semibold U+0029 has outlines
+[PASS] Semibold U+002A has outlines
+[PASS] Semibold U+002B has outlines
+[PASS] Semibold U+002C has outlines
+[PASS] Semibold U+002D has outlines
+[PASS] Semibold U+002E has outlines
+[PASS] Semibold U+002F has outlines
+[PASS] Semibold U+0030 has outlines
+[PASS] Semibold U+0031 has outlines
+[PASS] Semibold U+0032 has outlines
+[PASS] Semibold U+0033 has outlines
+[PASS] Semibold U+0034 has outlines
+[PASS] Semibold U+0035 has outlines
+[PASS] Semibold U+0036 has outlines
+[PASS] Semibold U+0037 has outlines
+[PASS] Semibold U+0038 has outlines
+[PASS] Semibold U+0039 has outlines
+[PASS] Semibold U+003A has outlines
+[PASS] Semibold U+003B has outlines
+[PASS] Semibold U+003C has outlines
+[PASS] Semibold U+003D has outlines
+[PASS] Semibold U+003E has outlines
+[PASS] Semibold U+003F has outlines
+[PASS] Semibold U+0040 has outlines
+[PASS] Semibold U+0041 has outlines
+[PASS] Semibold U+0042 has outlines
+[PASS] Semibold U+0043 has outlines
+[PASS] Semibold U+0044 has outlines
+[PASS] Semibold U+0045 has outlines
+[PASS] Semibold U+0046 has outlines
+[PASS] Semibold U+0047 has outlines
+[PASS] Semibold U+0048 has outlines
+[PASS] Semibold U+0049 has outlines
+[PASS] Semibold U+004A has outlines
+[PASS] Semibold U+004B has outlines
+[PASS] Semibold U+004C has outlines
+[PASS] Semibold U+004D has outlines
+[PASS] Semibold U+004E has outlines
+[PASS] Semibold U+004F has outlines
+[PASS] Semibold U+0050 has outlines
+[PASS] Semibold U+0051 has outlines
+[PASS] Semibold U+0052 has outlines
+[PASS] Semibold U+0053 has outlines
+[PASS] Semibold U+0054 has outlines
+[PASS] Semibold U+0055 has outlines
+[PASS] Semibold U+0056 has outlines
+[PASS] Semibold U+0057 has outlines
+[PASS] Semibold U+0058 has outlines
+[PASS] Semibold U+0059 has outlines
+[PASS] Semibold U+005A has outlines
+[PASS] Semibold U+005B has outlines
+[PASS] Semibold U+005C has outlines
+[PASS] Semibold U+005D has outlines
+[PASS] Semibold U+005E has outlines
+[PASS] Semibold U+005F has outlines
+[PASS] Semibold U+0061 has outlines
+[PASS] Semibold U+0062 has outlines
+[PASS] Semibold U+0063 has outlines
+[PASS] Semibold U+0064 has outlines
+[PASS] Semibold U+0065 has outlines
+[PASS] Semibold U+0066 has outlines
+[PASS] Semibold U+0067 has outlines
+[PASS] Semibold U+0068 has outlines
+[PASS] Semibold U+0069 has outlines
+[PASS] Semibold U+006A has outlines
+[PASS] Semibold U+006B has outlines
+[PASS] Semibold U+006C has outlines
+[PASS] Semibold U+006D has outlines
+[PASS] Semibold U+006E has outlines
+[PASS] Semibold U+006F has outlines
+[PASS] Semibold U+0070 has outlines
+[PASS] Semibold U+0071 has outlines
+[PASS] Semibold U+0072 has outlines
+[PASS] Semibold U+0073 has outlines
+[PASS] Semibold U+0074 has outlines
+[PASS] Semibold U+0075 has outlines
+[PASS] Semibold U+0076 has outlines
+[PASS] Semibold U+0077 has outlines
+[PASS] Semibold U+0078 has outlines
+[PASS] Semibold U+0079 has outlines
+[PASS] Semibold U+007A has outlines
+[PASS] Semibold U+007B has outlines
+[PASS] Semibold U+007C has outlines
+[PASS] Semibold U+007D has outlines
+[PASS] Semibold U+007E has outlines
+[PASS] Semibold U+00A1 has outlines
+[PASS] Semibold U+00A2 has outlines
+[PASS] Semibold U+00A3 has outlines
+[PASS] Semibold U+00A4 has outlines
+[PASS] Semibold U+00A5 has outlines
+[PASS] Semibold U+00A7 has outlines
+[PASS] Semibold U+00A9 has outlines
+[PASS] Semibold U+00AA has outlines
+[PASS] Semibold U+00AC has outlines
+[PASS] Semibold U+00AE has outlines
+[PASS] Semibold U+00B0 has outlines
+[PASS] Semibold U+00B1 has outlines
+[PASS] Semibold U+00B2 has outlines
+[PASS] Semibold U+00B3 has outlines
+[PASS] Semibold U+00B5 has outlines
+[PASS] Semibold U+00B6 has outlines
+[PASS] Semibold U+00B7 has outlines
+[PASS] Semibold U+00B9 has outlines
+[PASS] Semibold U+00BA has outlines
+[PASS] Semibold U+00BC has outlines
+[PASS] Semibold U+00BD has outlines
+[PASS] Semibold U+00BE has outlines
+[PASS] Semibold U+00BF has outlines
+[PASS] Semibold U+00C0 has outlines
+[PASS] Semibold U+00C1 has outlines
+[PASS] Semibold U+00C2 has outlines
+[PASS] Semibold U+00C3 has outlines
+[PASS] Semibold U+00C4 has outlines
+[PASS] Semibold U+00C5 has outlines
+[PASS] Semibold U+00C6 has outlines
+[PASS] Semibold U+00C7 has outlines
+[PASS] Semibold U+00C8 has outlines
+[PASS] Semibold U+00C9 has outlines
+[PASS] Semibold U+00CA has outlines
+[PASS] Semibold U+00CB has outlines
+[PASS] Semibold U+00CC has outlines
+[PASS] Semibold U+00CD has outlines
+[PASS] Semibold U+00CE has outlines
+[PASS] Semibold U+00CF has outlines
+[PASS] Semibold U+00D1 has outlines
+[PASS] Semibold U+00D2 has outlines
+[PASS] Semibold U+00D3 has outlines
+[PASS] Semibold U+00D4 has outlines
+[PASS] Semibold U+00D5 has outlines
+[PASS] Semibold U+00D6 has outlines
+[PASS] Semibold U+00D7 has outlines
+[PASS] Semibold U+00D8 has outlines
+[PASS] Semibold U+00D9 has outlines
+[PASS] Semibold U+00DA has outlines
+[PASS] Semibold U+00DB has outlines
+[PASS] Semibold U+00DC has outlines
+[PASS] Semibold U+00DD has outlines
+[PASS] Semibold U+00E0 has outlines
+[PASS] Semibold U+00E1 has outlines
+[PASS] Semibold U+00E2 has outlines
+[PASS] Semibold U+00E3 has outlines
+[PASS] Semibold U+00E4 has outlines
+[PASS] Semibold U+00E5 has outlines
+[PASS] Semibold U+00E6 has outlines
+[PASS] Semibold U+00E7 has outlines
+[PASS] Semibold U+00E8 has outlines
+[PASS] Semibold U+00E9 has outlines
+[PASS] Semibold U+00EA has outlines
+[PASS] Semibold U+00EB has outlines
+[PASS] Semibold U+00EC has outlines
+[PASS] Semibold U+00ED has outlines
+[PASS] Semibold U+00EE has outlines
+[PASS] Semibold U+00EF has outlines
+[PASS] Semibold U+00F1 has outlines
+[PASS] Semibold U+00F2 has outlines
+[PASS] Semibold U+00F3 has outlines
+[PASS] Semibold U+00F4 has outlines
+[PASS] Semibold U+00F5 has outlines
+[PASS] Semibold U+00F6 has outlines
+[PASS] Semibold U+00F7 has outlines
+[PASS] Semibold U+00F8 has outlines
+[PASS] Semibold U+00F9 has outlines
+[PASS] Semibold U+00FA has outlines
+[PASS] Semibold U+00FB has outlines
+[PASS] Semibold U+00FC has outlines
+[PASS] Semibold U+00FD has outlines
+[PASS] Semibold U+00FF has outlines
+[PASS] Semibold U+0131 has outlines
+[PASS] Semibold U+2013 has outlines
+[PASS] Semibold U+2014 has outlines
+[PASS] Semibold U+2018 has outlines
+[PASS] Semibold U+2019 has outlines
+[PASS] Semibold U+201A has outlines
+[PASS] Semibold U+201C has outlines
+[PASS] Semibold U+201D has outlines
+[PASS] Semibold U+201E has outlines
+[PASS] Semibold U+2022 has outlines
+[PASS] Semibold U+2026 has outlines
+[PASS] Semibold U+20AC has outlines
+[PASS] Semibold U+20B9 has outlines
+[PASS] Semibold U+2122 has outlines
+[PASS] Semibold U+2212 has outlines
+[PASS] Semibold U+25CC has outlines
+[PASS] Semibold maps '#'
+[PASS] Semibold maps '$'
+[PASS] Semibold maps '%'
+[PASS] Semibold maps '&'
+[PASS] Semibold maps '('
+[PASS] Semibold maps ')'
+[PASS] Semibold maps '*'
+[PASS] Semibold maps '+'
+[PASS] Semibold maps '/'
+[PASS] Semibold maps '<'
+[PASS] Semibold maps '>'
+[PASS] Semibold maps '@'
+[PASS] Semibold maps '['
+[PASS] Semibold maps '\\'
+[PASS] Semibold maps ']'
+[PASS] Semibold maps '^'
+[PASS] Semibold maps '{'
+[PASS] Semibold maps '|'
+[PASS] Semibold maps '}'
+[PASS] Semibold maps '~'
+[PASS] Semibold maps '¢'
+[PASS] Semibold maps '£'
+[PASS] Semibold maps '¤'
+[PASS] Semibold maps '¥'
+[PASS] Semibold maps '§'
+[PASS] Semibold maps '©'
+[PASS] Semibold maps '¬'
+[PASS] Semibold maps '®'
+[PASS] Semibold maps '°'
+[PASS] Semibold maps '±'
+[PASS] Semibold maps '²'
+[PASS] Semibold maps '³'
+[PASS] Semibold maps 'µ'
+[PASS] Semibold maps '¶'
+[PASS] Semibold maps '¹'
+[PASS] Semibold maps '¼'
+[PASS] Semibold maps '½'
+[PASS] Semibold maps '¾'
+[PASS] Semibold maps 'À'
+[PASS] Semibold maps 'Á'
+[PASS] Semibold maps 'Â'
+[PASS] Semibold maps 'Ã'
+[PASS] Semibold maps 'Ä'
+[PASS] Semibold maps 'Å'
+[PASS] Semibold maps 'Æ'
+[PASS] Semibold maps 'Ç'
+[PASS] Semibold maps 'È'
+[PASS] Semibold maps 'É'
+[PASS] Semibold maps 'Ê'
+[PASS] Semibold maps 'Ë'
+[PASS] Semibold maps 'Ì'
+[PASS] Semibold maps 'Í'
+[PASS] Semibold maps 'Î'
+[PASS] Semibold maps 'Ï'
+[PASS] Semibold maps 'Ñ'
+[PASS] Semibold maps 'Ò'
+[PASS] Semibold maps 'Ó'
+[PASS] Semibold maps 'Ô'
+[PASS] Semibold maps 'Õ'
+[PASS] Semibold maps 'Ö'
+[PASS] Semibold maps '×'
+[PASS] Semibold maps 'Ø'
+[PASS] Semibold maps 'Ù'
+[PASS] Semibold maps 'Ú'
+[PASS] Semibold maps 'Û'
+[PASS] Semibold maps 'Ü'
+[PASS] Semibold maps 'Ý'
+[PASS] Semibold maps 'à'
+[PASS] Semibold maps 'á'
+[PASS] Semibold maps 'â'
+[PASS] Semibold maps 'ã'
+[PASS] Semibold maps 'ä'
+[PASS] Semibold maps 'å'
+[PASS] Semibold maps 'æ'
+[PASS] Semibold maps 'ç'
+[PASS] Semibold maps 'è'
+[PASS] Semibold maps 'é'
+[PASS] Semibold maps 'ê'
+[PASS] Semibold maps 'ë'
+[PASS] Semibold maps 'ì'
+[PASS] Semibold maps 'í'
+[PASS] Semibold maps 'î'
+[PASS] Semibold maps 'ï'
+[PASS] Semibold maps 'ñ'
+[PASS] Semibold maps 'ò'
+[PASS] Semibold maps 'ó'
+[PASS] Semibold maps 'ô'
+[PASS] Semibold maps 'õ'
+[PASS] Semibold maps 'ö'
+[PASS] Semibold maps 'ø'
+[PASS] Semibold maps 'ù'
+[PASS] Semibold maps 'ú'
+[PASS] Semibold maps 'û'
+[PASS] Semibold maps 'ü'
+[PASS] Semibold maps 'ý'
+[PASS] Semibold maps 'ÿ'
+[PASS] Semibold maps '€'
+[PASS] Semibold maps '₹'
+[PASS] Semibold WOFF2 glyph order matches TTF
+[PASS] Semibold WOFF2 coverage matches TTF
+[PASS] Bold glyph order matches Regular
+[PASS] Bold coverage matches Regular
+[PASS] Bold advance width matches Regular for .notdef
+[PASS] Bold advance width matches Regular for .null
+[PASS] Bold advance width matches Regular for nonmarkingreturn
+[PASS] Bold advance width matches Regular for space
+[PASS] Bold advance width matches Regular for exclam
+[PASS] Bold advance width matches Regular for quotedbl
+[PASS] Bold advance width matches Regular for numbersign
+[PASS] Bold advance width matches Regular for dollar
+[PASS] Bold advance width matches Regular for percent
+[PASS] Bold advance width matches Regular for ampersand
+[PASS] Bold advance width matches Regular for quotesingle
+[PASS] Bold advance width matches Regular for parenleft
+[PASS] Bold advance width matches Regular for parenright
+[PASS] Bold advance width matches Regular for asterisk
+[PASS] Bold advance width matches Regular for plus
+[PASS] Bold advance width matches Regular for comma
+[PASS] Bold advance width matches Regular for hyphen
+[PASS] Bold advance width matches Regular for period
+[PASS] Bold advance width matches Regular for slash
+[PASS] Bold advance width matches Regular for zero
+[PASS] Bold advance width matches Regular for one
+[PASS] Bold advance width matches Regular for two
+[PASS] Bold advance width matches Regular for three
+[PASS] Bold advance width matches Regular for four
+[PASS] Bold advance width matches Regular for five
+[PASS] Bold advance width matches Regular for six
+[PASS] Bold advance width matches Regular for seven
+[PASS] Bold advance width matches Regular for eight
+[PASS] Bold advance width matches Regular for nine
+[PASS] Bold advance width matches Regular for colon
+[PASS] Bold advance width matches Regular for semicolon
+[PASS] Bold advance width matches Regular for less
+[PASS] Bold advance width matches Regular for equal
+[PASS] Bold advance width matches Regular for greater
+[PASS] Bold advance width matches Regular for question
+[PASS] Bold advance width matches Regular for at
+[PASS] Bold advance width matches Regular for A
+[PASS] Bold advance width matches Regular for B
+[PASS] Bold advance width matches Regular for C
+[PASS] Bold advance width matches Regular for D
+[PASS] Bold advance width matches Regular for E
+[PASS] Bold advance width matches Regular for F
+[PASS] Bold advance width matches Regular for G
+[PASS] Bold advance width matches Regular for H
+[PASS] Bold advance width matches Regular for I
+[PASS] Bold advance width matches Regular for J
+[PASS] Bold advance width matches Regular for K
+[PASS] Bold advance width matches Regular for L
+[PASS] Bold advance width matches Regular for M
+[PASS] Bold advance width matches Regular for N
+[PASS] Bold advance width matches Regular for O
+[PASS] Bold advance width matches Regular for P
+[PASS] Bold advance width matches Regular for Q
+[PASS] Bold advance width matches Regular for R
+[PASS] Bold advance width matches Regular for S
+[PASS] Bold advance width matches Regular for T
+[PASS] Bold advance width matches Regular for U
+[PASS] Bold advance width matches Regular for V
+[PASS] Bold advance width matches Regular for W
+[PASS] Bold advance width matches Regular for X
+[PASS] Bold advance width matches Regular for Y
+[PASS] Bold advance width matches Regular for Z
+[PASS] Bold advance width matches Regular for bracketleft
+[PASS] Bold advance width matches Regular for backslash
+[PASS] Bold advance width matches Regular for bracketright
+[PASS] Bold advance width matches Regular for asciicircum
+[PASS] Bold advance width matches Regular for underscore
+[PASS] Bold advance width matches Regular for a
+[PASS] Bold advance width matches Regular for b
+[PASS] Bold advance width matches Regular for c
+[PASS] Bold advance width matches Regular for d
+[PASS] Bold advance width matches Regular for e
+[PASS] Bold advance width matches Regular for f
+[PASS] Bold advance width matches Regular for g
+[PASS] Bold advance width matches Regular for h
+[PASS] Bold advance width matches Regular for i
+[PASS] Bold advance width matches Regular for j
+[PASS] Bold advance width matches Regular for k
+[PASS] Bold advance width matches Regular for l
+[PASS] Bold advance width matches Regular for m
+[PASS] Bold advance width matches Regular for n
+[PASS] Bold advance width matches Regular for o
+[PASS] Bold advance width matches Regular for p
+[PASS] Bold advance width matches Regular for q
+[PASS] Bold advance width matches Regular for r
+[PASS] Bold advance width matches Regular for s
+[PASS] Bold advance width matches Regular for t
+[PASS] Bold advance width matches Regular for u
+[PASS] Bold advance width matches Regular for v
+[PASS] Bold advance width matches Regular for w
+[PASS] Bold advance width matches Regular for x
+[PASS] Bold advance width matches Regular for y
+[PASS] Bold advance width matches Regular for z
+[PASS] Bold advance width matches Regular for braceleft
+[PASS] Bold advance width matches Regular for bar
+[PASS] Bold advance width matches Regular for braceright
+[PASS] Bold advance width matches Regular for asciitilde
+[PASS] Bold advance width matches Regular for uni00A0
+[PASS] Bold advance width matches Regular for exclamdown
+[PASS] Bold advance width matches Regular for cent
+[PASS] Bold advance width matches Regular for sterling
+[PASS] Bold advance width matches Regular for currency
+[PASS] Bold advance width matches Regular for yen
+[PASS] Bold advance width matches Regular for section
+[PASS] Bold advance width matches Regular for copyright
+[PASS] Bold advance width matches Regular for ordfeminine
+[PASS] Bold advance width matches Regular for notsign
+[PASS] Bold advance width matches Regular for registered
+[PASS] Bold advance width matches Regular for degree
+[PASS] Bold advance width matches Regular for plusminus
+[PASS] Bold advance width matches Regular for twosuperior
+[PASS] Bold advance width matches Regular for threesuperior
+[PASS] Bold advance width matches Regular for mu
+[PASS] Bold advance width matches Regular for paragraph
+[PASS] Bold advance width matches Regular for periodcentered
+[PASS] Bold advance width matches Regular for onesuperior
+[PASS] Bold advance width matches Regular for ordmasculine
+[PASS] Bold advance width matches Regular for onequarter
+[PASS] Bold advance width matches Regular for onehalf
+[PASS] Bold advance width matches Regular for threequarters
+[PASS] Bold advance width matches Regular for questiondown
+[PASS] Bold advance width matches Regular for Agrave
+[PASS] Bold advance width matches Regular for Aacute
+[PASS] Bold advance width matches Regular for Acircumflex
+[PASS] Bold advance width matches Regular for Atilde
+[PASS] Bold advance width matches Regular for Adieresis
+[PASS] Bold advance width matches Regular for Aring
+[PASS] Bold advance width matches Regular for AE
+[PASS] Bold advance width matches Regular for Ccedilla
+[PASS] Bold advance width matches Regular for Egrave
+[PASS] Bold advance width matches Regular for Eacute
+[PASS] Bold advance width matches Regular for Ecircumflex
+[PASS] Bold advance width matches Regular for Edieresis
+[PASS] Bold advance width matches Regular for Igrave
+[PASS] Bold advance width matches Regular for Iacute
+[PASS] Bold advance width matches Regular for Icircumflex
+[PASS] Bold advance width matches Regular for Idieresis
+[PASS] Bold advance width matches Regular for Ntilde
+[PASS] Bold advance width matches Regular for Ograve
+[PASS] Bold advance width matches Regular for Oacute
+[PASS] Bold advance width matches Regular for Ocircumflex
+[PASS] Bold advance width matches Regular for Otilde
+[PASS] Bold advance width matches Regular for Odieresis
+[PASS] Bold advance width matches Regular for multiply
+[PASS] Bold advance width matches Regular for Oslash
+[PASS] Bold advance width matches Regular for Ugrave
+[PASS] Bold advance width matches Regular for Uacute
+[PASS] Bold advance width matches Regular for Ucircumflex
+[PASS] Bold advance width matches Regular for Udieresis
+[PASS] Bold advance width matches Regular for Yacute
+[PASS] Bold advance width matches Regular for agrave
+[PASS] Bold advance width matches Regular for aacute
+[PASS] Bold advance width matches Regular for acircumflex
+[PASS] Bold advance width matches Regular for atilde
+[PASS] Bold advance width matches Regular for adieresis
+[PASS] Bold advance width matches Regular for aring
+[PASS] Bold advance width matches Regular for ae
+[PASS] Bold advance width matches Regular for ccedilla
+[PASS] Bold advance width matches Regular for egrave
+[PASS] Bold advance width matches Regular for eacute
+[PASS] Bold advance width matches Regular for ecircumflex
+[PASS] Bold advance width matches Regular for edieresis
+[PASS] Bold advance width matches Regular for igrave
+[PASS] Bold advance width matches Regular for iacute
+[PASS] Bold advance width matches Regular for icircumflex
+[PASS] Bold advance width matches Regular for idieresis
+[PASS] Bold advance width matches Regular for ntilde
+[PASS] Bold advance width matches Regular for ograve
+[PASS] Bold advance width matches Regular for oacute
+[PASS] Bold advance width matches Regular for ocircumflex
+[PASS] Bold advance width matches Regular for otilde
+[PASS] Bold advance width matches Regular for odieresis
+[PASS] Bold advance width matches Regular for divide
+[PASS] Bold advance width matches Regular for oslash
+[PASS] Bold advance width matches Regular for ugrave
+[PASS] Bold advance width matches Regular for uacute
+[PASS] Bold advance width matches Regular for ucircumflex
+[PASS] Bold advance width matches Regular for udieresis
+[PASS] Bold advance width matches Regular for yacute
+[PASS] Bold advance width matches Regular for ydieresis
+[PASS] Bold advance width matches Regular for dotlessi
+[PASS] Bold advance width matches Regular for endash
+[PASS] Bold advance width matches Regular for emdash
+[PASS] Bold advance width matches Regular for quoteleft
+[PASS] Bold advance width matches Regular for quoteright
+[PASS] Bold advance width matches Regular for quotesinglbase
+[PASS] Bold advance width matches Regular for quotedblleft
+[PASS] Bold advance width matches Regular for quotedblright
+[PASS] Bold advance width matches Regular for quotedblbase
+[PASS] Bold advance width matches Regular for bullet
+[PASS] Bold advance width matches Regular for ellipsis
+[PASS] Bold advance width matches Regular for Euro
+[PASS] Bold advance width matches Regular for IndianRupee
+[PASS] Bold advance width matches Regular for trademark
+[PASS] Bold advance width matches Regular for minus
+[PASS] Bold advance width matches Regular for uni25CC
+[PASS] Bold advance width matches Regular for idotaccent
+[PASS] Bold advance width matches Regular for periodcentered.loclCAT
+[PASS] Bold advance width matches Regular for periodcentered.loclCAT.case
+[PASS] Bold advance width matches Regular for grave.cap
+[PASS] Bold advance width matches Regular for acute.cap
+[PASS] Bold advance width matches Regular for circumflex.cap
+[PASS] Bold advance width matches Regular for tilde.cap
+[PASS] Bold advance width matches Regular for dieresis.cap
+[PASS] Bold advance width matches Regular for ring.cap
+[PASS] Bold advance width matches Regular for cedilla.cap
+[PASS] Bold U+0021 has outlines
+[PASS] Bold U+0022 has outlines
+[PASS] Bold U+0023 has outlines
+[PASS] Bold U+0024 has outlines
+[PASS] Bold U+0025 has outlines
+[PASS] Bold U+0026 has outlines
+[PASS] Bold U+0027 has outlines
+[PASS] Bold U+0028 has outlines
+[PASS] Bold U+0029 has outlines
+[PASS] Bold U+002A has outlines
+[PASS] Bold U+002B has outlines
+[PASS] Bold U+002C has outlines
+[PASS] Bold U+002D has outlines
+[PASS] Bold U+002E has outlines
+[PASS] Bold U+002F has outlines
+[PASS] Bold U+0030 has outlines
+[PASS] Bold U+0031 has outlines
+[PASS] Bold U+0032 has outlines
+[PASS] Bold U+0033 has outlines
+[PASS] Bold U+0034 has outlines
+[PASS] Bold U+0035 has outlines
+[PASS] Bold U+0036 has outlines
+[PASS] Bold U+0037 has outlines
+[PASS] Bold U+0038 has outlines
+[PASS] Bold U+0039 has outlines
+[PASS] Bold U+003A has outlines
+[PASS] Bold U+003B has outlines
+[PASS] Bold U+003C has outlines
+[PASS] Bold U+003D has outlines
+[PASS] Bold U+003E has outlines
+[PASS] Bold U+003F has outlines
+[PASS] Bold U+0040 has outlines
+[PASS] Bold U+0041 has outlines
+[PASS] Bold U+0042 has outlines
+[PASS] Bold U+0043 has outlines
+[PASS] Bold U+0044 has outlines
+[PASS] Bold U+0045 has outlines
+[PASS] Bold U+0046 has outlines
+[PASS] Bold U+0047 has outlines
+[PASS] Bold U+0048 has outlines
+[PASS] Bold U+0049 has outlines
+[PASS] Bold U+004A has outlines
+[PASS] Bold U+004B has outlines
+[PASS] Bold U+004C has outlines
+[PASS] Bold U+004D has outlines
+[PASS] Bold U+004E has outlines
+[PASS] Bold U+004F has outlines
+[PASS] Bold U+0050 has outlines
+[PASS] Bold U+0051 has outlines
+[PASS] Bold U+0052 has outlines
+[PASS] Bold U+0053 has outlines
+[PASS] Bold U+0054 has outlines
+[PASS] Bold U+0055 has outlines
+[PASS] Bold U+0056 has outlines
+[PASS] Bold U+0057 has outlines
+[PASS] Bold U+0058 has outlines
+[PASS] Bold U+0059 has outlines
+[PASS] Bold U+005A has outlines
+[PASS] Bold U+005B has outlines
+[PASS] Bold U+005C has outlines
+[PASS] Bold U+005D has outlines
+[PASS] Bold U+005E has outlines
+[PASS] Bold U+005F has outlines
+[PASS] Bold U+0061 has outlines
+[PASS] Bold U+0062 has outlines
+[PASS] Bold U+0063 has outlines
+[PASS] Bold U+0064 has outlines
+[PASS] Bold U+0065 has outlines
+[PASS] Bold U+0066 has outlines
+[PASS] Bold U+0067 has outlines
+[PASS] Bold U+0068 has outlines
+[PASS] Bold U+0069 has outlines
+[PASS] Bold U+006A has outlines
+[PASS] Bold U+006B has outlines
+[PASS] Bold U+006C has outlines
+[PASS] Bold U+006D has outlines
+[PASS] Bold U+006E has outlines
+[PASS] Bold U+006F has outlines
+[PASS] Bold U+0070 has outlines
+[PASS] Bold U+0071 has outlines
+[PASS] Bold U+0072 has outlines
+[PASS] Bold U+0073 has outlines
+[PASS] Bold U+0074 has outlines
+[PASS] Bold U+0075 has outlines
+[PASS] Bold U+0076 has outlines
+[PASS] Bold U+0077 has outlines
+[PASS] Bold U+0078 has outlines
+[PASS] Bold U+0079 has outlines
+[PASS] Bold U+007A has outlines
+[PASS] Bold U+007B has outlines
+[PASS] Bold U+007C has outlines
+[PASS] Bold U+007D has outlines
+[PASS] Bold U+007E has outlines
+[PASS] Bold U+00A1 has outlines
+[PASS] Bold U+00A2 has outlines
+[PASS] Bold U+00A3 has outlines
+[PASS] Bold U+00A4 has outlines
+[PASS] Bold U+00A5 has outlines
+[PASS] Bold U+00A7 has outlines
+[PASS] Bold U+00A9 has outlines
+[PASS] Bold U+00AA has outlines
+[PASS] Bold U+00AC has outlines
+[PASS] Bold U+00AE has outlines
+[PASS] Bold U+00B0 has outlines
+[PASS] Bold U+00B1 has outlines
+[PASS] Bold U+00B2 has outlines
+[PASS] Bold U+00B3 has outlines
+[PASS] Bold U+00B5 has outlines
+[PASS] Bold U+00B6 has outlines
+[PASS] Bold U+00B7 has outlines
+[PASS] Bold U+00B9 has outlines
+[PASS] Bold U+00BA has outlines
+[PASS] Bold U+00BC has outlines
+[PASS] Bold U+00BD has outlines
+[PASS] Bold U+00BE has outlines
+[PASS] Bold U+00BF has outlines
+[PASS] Bold U+00C0 has outlines
+[PASS] Bold U+00C1 has outlines
+[PASS] Bold U+00C2 has outlines
+[PASS] Bold U+00C3 has outlines
+[PASS] Bold U+00C4 has outlines
+[PASS] Bold U+00C5 has outlines
+[PASS] Bold U+00C6 has outlines
+[PASS] Bold U+00C7 has outlines
+[PASS] Bold U+00C8 has outlines
+[PASS] Bold U+00C9 has outlines
+[PASS] Bold U+00CA has outlines
+[PASS] Bold U+00CB has outlines
+[PASS] Bold U+00CC has outlines
+[PASS] Bold U+00CD has outlines
+[PASS] Bold U+00CE has outlines
+[PASS] Bold U+00CF has outlines
+[PASS] Bold U+00D1 has outlines
+[PASS] Bold U+00D2 has outlines
+[PASS] Bold U+00D3 has outlines
+[PASS] Bold U+00D4 has outlines
+[PASS] Bold U+00D5 has outlines
+[PASS] Bold U+00D6 has outlines
+[PASS] Bold U+00D7 has outlines
+[PASS] Bold U+00D8 has outlines
+[PASS] Bold U+00D9 has outlines
+[PASS] Bold U+00DA has outlines
+[PASS] Bold U+00DB has outlines
+[PASS] Bold U+00DC has outlines
+[PASS] Bold U+00DD has outlines
+[PASS] Bold U+00E0 has outlines
+[PASS] Bold U+00E1 has outlines
+[PASS] Bold U+00E2 has outlines
+[PASS] Bold U+00E3 has outlines
+[PASS] Bold U+00E4 has outlines
+[PASS] Bold U+00E5 has outlines
+[PASS] Bold U+00E6 has outlines
+[PASS] Bold U+00E7 has outlines
+[PASS] Bold U+00E8 has outlines
+[PASS] Bold U+00E9 has outlines
+[PASS] Bold U+00EA has outlines
+[PASS] Bold U+00EB has outlines
+[PASS] Bold U+00EC has outlines
+[PASS] Bold U+00ED has outlines
+[PASS] Bold U+00EE has outlines
+[PASS] Bold U+00EF has outlines
+[PASS] Bold U+00F1 has outlines
+[PASS] Bold U+00F2 has outlines
+[PASS] Bold U+00F3 has outlines
+[PASS] Bold U+00F4 has outlines
+[PASS] Bold U+00F5 has outlines
+[PASS] Bold U+00F6 has outlines
+[PASS] Bold U+00F7 has outlines
+[PASS] Bold U+00F8 has outlines
+[PASS] Bold U+00F9 has outlines
+[PASS] Bold U+00FA has outlines
+[PASS] Bold U+00FB has outlines
+[PASS] Bold U+00FC has outlines
+[PASS] Bold U+00FD has outlines
+[PASS] Bold U+00FF has outlines
+[PASS] Bold U+0131 has outlines
+[PASS] Bold U+2013 has outlines
+[PASS] Bold U+2014 has outlines
+[PASS] Bold U+2018 has outlines
+[PASS] Bold U+2019 has outlines
+[PASS] Bold U+201A has outlines
+[PASS] Bold U+201C has outlines
+[PASS] Bold U+201D has outlines
+[PASS] Bold U+201E has outlines
+[PASS] Bold U+2022 has outlines
+[PASS] Bold U+2026 has outlines
+[PASS] Bold U+20AC has outlines
+[PASS] Bold U+20B9 has outlines
+[PASS] Bold U+2122 has outlines
+[PASS] Bold U+2212 has outlines
+[PASS] Bold U+25CC has outlines
+[PASS] Bold maps '#'
+[PASS] Bold maps '$'
+[PASS] Bold maps '%'
+[PASS] Bold maps '&'
+[PASS] Bold maps '('
+[PASS] Bold maps ')'
+[PASS] Bold maps '*'
+[PASS] Bold maps '+'
+[PASS] Bold maps '/'
+[PASS] Bold maps '<'
+[PASS] Bold maps '>'
+[PASS] Bold maps '@'
+[PASS] Bold maps '['
+[PASS] Bold maps '\\'
+[PASS] Bold maps ']'
+[PASS] Bold maps '^'
+[PASS] Bold maps '{'
+[PASS] Bold maps '|'
+[PASS] Bold maps '}'
+[PASS] Bold maps '~'
+[PASS] Bold maps '¢'
+[PASS] Bold maps '£'
+[PASS] Bold maps '¤'
+[PASS] Bold maps '¥'
+[PASS] Bold maps '§'
+[PASS] Bold maps '©'
+[PASS] Bold maps '¬'
+[PASS] Bold maps '®'
+[PASS] Bold maps '°'
+[PASS] Bold maps '±'
+[PASS] Bold maps '²'
+[PASS] Bold maps '³'
+[PASS] Bold maps 'µ'
+[PASS] Bold maps '¶'
+[PASS] Bold maps '¹'
+[PASS] Bold maps '¼'
+[PASS] Bold maps '½'
+[PASS] Bold maps '¾'
+[PASS] Bold maps 'À'
+[PASS] Bold maps 'Á'
+[PASS] Bold maps 'Â'
+[PASS] Bold maps 'Ã'
+[PASS] Bold maps 'Ä'
+[PASS] Bold maps 'Å'
+[PASS] Bold maps 'Æ'
+[PASS] Bold maps 'Ç'
+[PASS] Bold maps 'È'
+[PASS] Bold maps 'É'
+[PASS] Bold maps 'Ê'
+[PASS] Bold maps 'Ë'
+[PASS] Bold maps 'Ì'
+[PASS] Bold maps 'Í'
+[PASS] Bold maps 'Î'
+[PASS] Bold maps 'Ï'
+[PASS] Bold maps 'Ñ'
+[PASS] Bold maps 'Ò'
+[PASS] Bold maps 'Ó'
+[PASS] Bold maps 'Ô'
+[PASS] Bold maps 'Õ'
+[PASS] Bold maps 'Ö'
+[PASS] Bold maps '×'
+[PASS] Bold maps 'Ø'
+[PASS] Bold maps 'Ù'
+[PASS] Bold maps 'Ú'
+[PASS] Bold maps 'Û'
+[PASS] Bold maps 'Ü'
+[PASS] Bold maps 'Ý'
+[PASS] Bold maps 'à'
+[PASS] Bold maps 'á'
+[PASS] Bold maps 'â'
+[PASS] Bold maps 'ã'
+[PASS] Bold maps 'ä'
+[PASS] Bold maps 'å'
+[PASS] Bold maps 'æ'
+[PASS] Bold maps 'ç'
+[PASS] Bold maps 'è'
+[PASS] Bold maps 'é'
+[PASS] Bold maps 'ê'
+[PASS] Bold maps 'ë'
+[PASS] Bold maps 'ì'
+[PASS] Bold maps 'í'
+[PASS] Bold maps 'î'
+[PASS] Bold maps 'ï'
+[PASS] Bold maps 'ñ'
+[PASS] Bold maps 'ò'
+[PASS] Bold maps 'ó'
+[PASS] Bold maps 'ô'
+[PASS] Bold maps 'õ'
+[PASS] Bold maps 'ö'
+[PASS] Bold maps 'ø'
+[PASS] Bold maps 'ù'
+[PASS] Bold maps 'ú'
+[PASS] Bold maps 'û'
+[PASS] Bold maps 'ü'
+[PASS] Bold maps 'ý'
+[PASS] Bold maps 'ÿ'
+[PASS] Bold maps '€'
+[PASS] Bold maps '₹'
+[PASS] Bold WOFF2 glyph order matches TTF
+[PASS] Bold WOFF2 coverage matches TTF
+
+FontForge outline validation
+------------------------------------------------------------------------
+Regular: PASS (clean); 54 inherited source missing-extrema warning(s) preserved
+  54 original-source glyphs retain missing-extrema warnings to avoid altering original outlines.
+Medium: PASS (clean)
+Semibold: PASS (clean)
+Bold: PASS (clean)
+
+Visual inspection
+------------------------------------------------------------------------
+Rendered proof available at: C:\Users\aksha\Downloads\MANEX Sans\.work\weights-proof.png
+Visual quality still requires human review; metadata validation is not a visual guarantee.
+
+Summary
+------------------------------------------------------------------------
+PASS: all automated checks passed.
